@@ -1,0 +1,717 @@
+{
+  "schema": "aibrandwatch.public-showcase.v1",
+  "generated_at": "2026-11-30T14:57:37Z",
+  "brand": "AI品牌观察员 · GEO 实测台",
+  "domestic": {
+    "label": "国内 4 引擎 · 服装批发 B2B（全脱敏行业大样本）",
+    "industry": "服饰供应链 / 女装批发平台",
+    "desensitized": true,
+    "date_range": {
+      "start": "2026-06-11",
+      "end": "2026-09-21",
+      "months": [
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09"
+      ]
+    },
+    "kpis": {
+      "total_records": 15828,
+      "valid_answers": 14966,
+      "total_citations": 135830,
+      "collection_runs": 948,
+      "unique_questions": 421,
+      "latest_month": "2026-09",
+      "latest_visibility_pct": 76.4,
+      "mom_visibility_delta_pp": -0.9,
+      "third_party_citation_pct": 99.2,
+      "official_citation_pct": 0.8
+    },
+    "monthly_series": [
+      {
+        "month": "2026-06",
+        "valid_answers": 1420,
+        "overall_visibility_pct": 77.6,
+        "overall_top_pos_pct": 43.1,
+        "platforms": {
+          "deepseek": {
+            "valid_answers": 238,
+            "visible_answers": 193,
+            "visibility_pct": 81.1,
+            "top_position_pct": 46.2
+          },
+          "doubao": {
+            "valid_answers": 590,
+            "visible_answers": 430,
+            "visibility_pct": 72.9,
+            "top_position_pct": 37.8
+          },
+          "qianwen": {
+            "valid_answers": 329,
+            "visible_answers": 273,
+            "visibility_pct": 83.0,
+            "top_position_pct": 45.0
+          },
+          "yuanbao": {
+            "valid_answers": 263,
+            "visible_answers": 206,
+            "visibility_pct": 78.3,
+            "top_position_pct": 49.8
+          }
+        }
+      },
+      {
+        "month": "2026-07",
+        "valid_answers": 6269,
+        "overall_visibility_pct": 81.1,
+        "overall_top_pos_pct": 38.8,
+        "platforms": {
+          "deepseek": {
+            "valid_answers": 1606,
+            "visible_answers": 1255,
+            "visibility_pct": 78.1,
+            "top_position_pct": 51.7
+          },
+          "doubao": {
+            "valid_answers": 1633,
+            "visible_answers": 1435,
+            "visibility_pct": 87.9,
+            "top_position_pct": 36.4
+          },
+          "qianwen": {
+            "valid_answers": 1819,
+            "visible_answers": 1544,
+            "visibility_pct": 84.9,
+            "top_position_pct": 32.9
+          },
+          "yuanbao": {
+            "valid_answers": 1211,
+            "visible_answers": 848,
+            "visibility_pct": 70.0,
+            "top_position_pct": 33.8
+          }
+        }
+      },
+      {
+        "month": "2026-08",
+        "valid_answers": 4246,
+        "overall_visibility_pct": 77.3,
+        "overall_top_pos_pct": 36.6,
+        "platforms": {
+          "deepseek": {
+            "valid_answers": 1269,
+            "visible_answers": 833,
+            "visibility_pct": 65.6,
+            "top_position_pct": 35.5
+          },
+          "doubao": {
+            "valid_answers": 887,
+            "visible_answers": 826,
+            "visibility_pct": 93.1,
+            "top_position_pct": 30.0
+          },
+          "qianwen": {
+            "valid_answers": 1350,
+            "visible_answers": 1022,
+            "visibility_pct": 75.7,
+            "top_position_pct": 41.4
+          },
+          "yuanbao": {
+            "valid_answers": 740,
+            "visible_answers": 600,
+            "visibility_pct": 81.1,
+            "top_position_pct": 37.8
+          }
+        }
+      },
+      {
+        "month": "2026-09",
+        "valid_answers": 3031,
+        "overall_visibility_pct": 76.4,
+        "overall_top_pos_pct": 40.6,
+        "platforms": {
+          "deepseek": {
+            "valid_answers": 992,
+            "visible_answers": 617,
+            "visibility_pct": 62.2,
+            "top_position_pct": 39.0
+          },
+          "doubao": {
+            "valid_answers": 700,
+            "visible_answers": 640,
+            "visibility_pct": 91.4,
+            "top_position_pct": 39.1
+          },
+          "qianwen": {
+            "valid_answers": 791,
+            "visible_answers": 624,
+            "visibility_pct": 78.9,
+            "top_position_pct": 44.2
+          },
+          "yuanbao": {
+            "valid_answers": 548,
+            "visible_answers": 435,
+            "visibility_pct": 79.4,
+            "top_position_pct": 40.0
+          }
+        }
+      }
+    ],
+    "platform_bars": [
+      {
+        "platform": "doubao",
+        "label": "豆包",
+        "latest_visibility_pct": 91.4,
+        "latest_top_pos_pct": 39.1,
+        "delta_mom_pp": -1.7,
+        "cumulative_answers": 3810,
+        "cumulative_visibility_pct": 87.4
+      },
+      {
+        "platform": "qianwen",
+        "label": "千问",
+        "latest_visibility_pct": 78.9,
+        "latest_top_pos_pct": 44.2,
+        "delta_mom_pp": 3.2,
+        "cumulative_answers": 4289,
+        "cumulative_visibility_pct": 80.7
+      },
+      {
+        "platform": "deepseek",
+        "label": "DeepSeek",
+        "latest_visibility_pct": 62.2,
+        "latest_top_pos_pct": 39.0,
+        "delta_mom_pp": -3.4,
+        "cumulative_answers": 4105,
+        "cumulative_visibility_pct": 70.6
+      },
+      {
+        "platform": "yuanbao",
+        "label": "元宝",
+        "latest_visibility_pct": 79.4,
+        "latest_top_pos_pct": 40.0,
+        "delta_mom_pp": -1.7,
+        "cumulative_answers": 2762,
+        "cumulative_visibility_pct": 75.6
+      }
+    ],
+    "source_types": [
+      {
+        "type": "third_party",
+        "label": "第三方媒体与垂直资讯",
+        "count": 100402,
+        "pct": 73.9
+      },
+      {
+        "type": "social",
+        "label": "社交与内容社区",
+        "count": 18123,
+        "pct": 13.3
+      },
+      {
+        "type": "ranking_review",
+        "label": "榜单与评测对比页",
+        "count": 9253,
+        "pct": 6.8
+      },
+      {
+        "type": "risk_source",
+        "label": "口碑投诉与风险源",
+        "count": 6968,
+        "pct": 5.1
+      },
+      {
+        "type": "official",
+        "label": "品牌官网与自有页",
+        "count": 1084,
+        "pct": 0.8
+      }
+    ],
+    "platform_source_mix": [
+      {
+        "platform": "doubao",
+        "label": "豆包",
+        "total_citations": 66163,
+        "shares_pct": {
+          "third_party": 59.3,
+          "social": 25.7,
+          "ranking_review": 9.9,
+          "risk_source": 3.6,
+          "official": 1.4
+        }
+      },
+      {
+        "platform": "qianwen",
+        "label": "千问",
+        "total_citations": 14915,
+        "shares_pct": {
+          "third_party": 78.9,
+          "social": 3.6,
+          "ranking_review": 15.0,
+          "risk_source": 2.4,
+          "official": 0.1
+        }
+      },
+      {
+        "platform": "deepseek",
+        "label": "DeepSeek",
+        "total_citations": 52803,
+        "shares_pct": {
+          "third_party": 90.3,
+          "social": 0.9,
+          "ranking_review": 0.6,
+          "risk_source": 7.9,
+          "official": 0.2
+        }
+      },
+      {
+        "platform": "yuanbao",
+        "label": "元宝",
+        "total_citations": 1949,
+        "shares_pct": {
+          "third_party": 87.3,
+          "social": 4.7,
+          "ranking_review": 7.5,
+          "risk_source": 0.0,
+          "official": 0.5
+        }
+      }
+    ],
+    "top_public_channels": [
+      {
+        "channel": "抖音",
+        "citations": 13889,
+        "share_pct": 10.2
+      },
+      {
+        "channel": "百度",
+        "citations": 6689,
+        "share_pct": 4.9
+      },
+      {
+        "channel": "新浪网",
+        "citations": 6144,
+        "share_pct": 4.5
+      },
+      {
+        "channel": "界面新闻",
+        "citations": 5922,
+        "share_pct": 4.4
+      },
+      {
+        "channel": "搜狐网",
+        "citations": 4196,
+        "share_pct": 3.1
+      },
+      {
+        "channel": "今日头条",
+        "citations": 3157,
+        "share_pct": 2.3
+      },
+      {
+        "channel": "黑猫投诉",
+        "citations": 2210,
+        "share_pct": 1.6
+      },
+      {
+        "channel": "知乎",
+        "citations": 2026,
+        "share_pct": 1.5
+      },
+      {
+        "channel": "网易",
+        "citations": 1121,
+        "share_pct": 0.8
+      },
+      {
+        "channel": "微博",
+        "citations": 182,
+        "share_pct": 0.1
+      }
+    ],
+    "brand_sov": [
+      {
+        "alias": "目标品牌（样本主测方）",
+        "is_target": true,
+        "appeared_records": 11806,
+        "presence_pct": 78.9
+      },
+      {
+        "alias": "同类竞品 A",
+        "is_target": false,
+        "appeared_records": 7193,
+        "presence_pct": 48.1
+      },
+      {
+        "alias": "同类竞品 B",
+        "is_target": false,
+        "appeared_records": 6960,
+        "presence_pct": 46.5
+      },
+      {
+        "alias": "同类竞品 C",
+        "is_target": false,
+        "appeared_records": 5264,
+        "presence_pct": 35.2
+      },
+      {
+        "alias": "同类竞品 D",
+        "is_target": false,
+        "appeared_records": 2828,
+        "presence_pct": 18.9
+      },
+      {
+        "alias": "同类竞品 E",
+        "is_target": false,
+        "appeared_records": 2102,
+        "presence_pct": 14.0
+      }
+    ],
+    "vendor_efficiency": [
+      {
+        "vendor_alias": "外包渠道商甲",
+        "published_rows": 248,
+        "unique_articles": 248,
+        "cited_articles": 54,
+        "citation_rate_pct": 21.8
+      },
+      {
+        "vendor_alias": "外包渠道商乙",
+        "published_rows": 1109,
+        "unique_articles": 1109,
+        "cited_articles": 162,
+        "citation_rate_pct": 14.6
+      },
+      {
+        "vendor_alias": "外包渠道商丙",
+        "published_rows": 604,
+        "unique_articles": 604,
+        "cited_articles": 30,
+        "citation_rate_pct": 5.0
+      }
+    ]
+  },
+  "overseas": {
+    "label": "出海 4 引擎 · 依理排盘 yilibazi.com（实名活体实验样本）",
+    "site": "https://www.yilibazi.com/",
+    "desensitized": false,
+    "date_range": {
+      "start": "2026-09-22",
+      "end": "2026-10-15"
+    },
+    "kpis": {
+      "total_records": 365,
+      "perplexity_observations": 131,
+      "perplexity_ok_observations": 107,
+      "unique_cited_domains": 236,
+      "yilibazi_baseline_citations": 0,
+      "engine_count": 4
+    },
+    "platform_bars": [
+      {
+        "platform": "perplexity",
+        "label": "Perplexity",
+        "answers": 145,
+        "avg_citations": 12.0,
+        "en_avg_citations": 1.0,
+        "zh_tw_avg_citations": 19.6,
+        "unique_domains": 200,
+        "yilibazi_citations": 0
+      },
+      {
+        "platform": "chatgpt",
+        "label": "ChatGPT",
+        "answers": 105,
+        "avg_citations": 1.7,
+        "en_avg_citations": 3.3,
+        "zh_tw_avg_citations": 1.0,
+        "unique_domains": 37,
+        "yilibazi_citations": 0
+      },
+      {
+        "platform": "gemini",
+        "label": "Gemini",
+        "answers": 96,
+        "avg_citations": 0.4,
+        "en_avg_citations": 3.4,
+        "zh_tw_avg_citations": 0.0,
+        "unique_domains": 8,
+        "yilibazi_citations": 0
+      },
+      {
+        "platform": "bing_copilot",
+        "label": "Bing Copilot",
+        "answers": 19,
+        "avg_citations": 3.5,
+        "en_avg_citations": null,
+        "zh_tw_avg_citations": 3.5,
+        "unique_domains": 11,
+        "yilibazi_citations": 0
+      }
+    ],
+    "platform_lang_matrix": [
+      {
+        "platform": "bing_copilot",
+        "label": "Bing Copilot",
+        "lang": "zh_tw",
+        "answers": 19,
+        "avg_citations": 3.5,
+        "unique_domains": 11
+      },
+      {
+        "platform": "chatgpt",
+        "label": "ChatGPT",
+        "lang": "en",
+        "answers": 27,
+        "avg_citations": 3.3,
+        "unique_domains": 13
+      },
+      {
+        "platform": "chatgpt",
+        "label": "ChatGPT",
+        "lang": "zh",
+        "answers": 10,
+        "avg_citations": 2.0,
+        "unique_domains": 6
+      },
+      {
+        "platform": "chatgpt",
+        "label": "ChatGPT",
+        "lang": "zh_tw",
+        "answers": 68,
+        "avg_citations": 1.0,
+        "unique_domains": 31
+      },
+      {
+        "platform": "gemini",
+        "label": "Gemini",
+        "lang": "en",
+        "answers": 11,
+        "avg_citations": 3.4,
+        "unique_domains": 7
+      },
+      {
+        "platform": "gemini",
+        "label": "Gemini",
+        "lang": "zh",
+        "answers": 5,
+        "avg_citations": 0.0,
+        "unique_domains": 0
+      },
+      {
+        "platform": "gemini",
+        "label": "Gemini",
+        "lang": "zh_tw",
+        "answers": 80,
+        "avg_citations": 0.0,
+        "unique_domains": 1
+      },
+      {
+        "platform": "perplexity",
+        "label": "Perplexity",
+        "lang": "en",
+        "answers": 55,
+        "avg_citations": 1.0,
+        "unique_domains": 36
+      },
+      {
+        "platform": "perplexity",
+        "label": "Perplexity",
+        "lang": "zh",
+        "answers": 9,
+        "avg_citations": 10.6,
+        "unique_domains": 29
+      },
+      {
+        "platform": "perplexity",
+        "label": "Perplexity",
+        "lang": "zh_tw",
+        "answers": 81,
+        "avg_citations": 19.6,
+        "unique_domains": 178
+      }
+    ],
+    "cross_lang_jaccard": [
+      {
+        "pair": "ChatGPT 英文 vs 繁中",
+        "platform": "chatgpt",
+        "a_count": 13,
+        "b_count": 31,
+        "shared": 7,
+        "jaccard_pct": 18.9
+      },
+      {
+        "pair": "ChatGPT 简中 vs 繁中",
+        "platform": "chatgpt",
+        "a_count": 6,
+        "b_count": 31,
+        "shared": 6,
+        "jaccard_pct": 19.4
+      },
+      {
+        "pair": "Perplexity 英文 vs 简中",
+        "platform": "perplexity",
+        "a_count": 36,
+        "b_count": 29,
+        "shared": 10,
+        "jaccard_pct": 18.2
+      },
+      {
+        "pair": "全平台：工具题 vs 百科题（跨意图隔离度）",
+        "platform": "all",
+        "a_count": 179,
+        "b_count": 85,
+        "shared": 28,
+        "jaccard_pct": 11.9
+      }
+    ],
+    "top_cited_domains": {
+      "chatgpt": [
+        {
+          "domain": "freebazi.com",
+          "hits": 22
+        },
+        {
+          "domain": "insightbazi.com",
+          "hits": 20
+        },
+        {
+          "domain": "bazicalculator.sg",
+          "hits": 15
+        },
+        {
+          "domain": "bazi-atlas.com",
+          "hits": 13
+        },
+        {
+          "domain": "sajucheop.com",
+          "hits": 12
+        },
+        {
+          "domain": "masterseanchan.com",
+          "hits": 10
+        }
+      ],
+      "perplexity": [
+        {
+          "domain": "ba-zi.ai",
+          "hits": 44
+        },
+        {
+          "domain": "baike.baidu.com",
+          "hits": 43
+        },
+        {
+          "domain": "fatemaster.ai",
+          "hits": 37
+        },
+        {
+          "domain": "zh.wikipedia.org",
+          "hits": 36
+        },
+        {
+          "domain": "openfate.ai",
+          "hits": 34
+        },
+        {
+          "domain": "fate.windada.com",
+          "hits": 28
+        }
+      ],
+      "gemini": [
+        {
+          "domain": "bazi-calculator.com",
+          "hits": 6
+        },
+        {
+          "domain": "mingshu.art",
+          "hits": 6
+        },
+        {
+          "domain": "openfate.ai",
+          "hits": 6
+        },
+        {
+          "domain": "bazi.allanteo.com",
+          "hits": 5
+        },
+        {
+          "domain": "fatemaster.ai",
+          "hits": 5
+        },
+        {
+          "domain": "trybazi.com",
+          "hits": 5
+        }
+      ],
+      "bing_copilot": [
+        {
+          "domain": "bilibili.com",
+          "hits": 4
+        },
+        {
+          "domain": "8words.com.tw",
+          "hits": 1
+        },
+        {
+          "domain": "apkpure.com",
+          "hits": 1
+        },
+        {
+          "domain": "bazi.goodsoul.live",
+          "hits": 1
+        },
+        {
+          "domain": "bbs.mychat.to",
+          "hits": 1
+        },
+        {
+          "domain": "bbs2.mychat.to",
+          "hits": 1
+        }
+      ]
+    },
+    "live_milestones": [
+      {
+        "date": "2026-09-22 ~ 10-15",
+        "stage": "基线摸底（如实归因：0 引用）",
+        "detail": "对 ChatGPT / Perplexity / Gemini / Bing Copilot 实采 365 条回答 + 131 条 Perplexity 连续观测，确认站内核心词在 AI 回答中引用数为 0，明确各语言与工具/百科题目的竞品信源池。",
+        "evidence_links": []
+      },
+      {
+        "date": "2026-11-27",
+        "stage": "站内收口与站外台湾生态实链建设",
+        "detail": "上线 sitemap 瘦身（181→132 URL）、繁体 CTR 改写与天乙贵人速查工具并完成 Google IndexNow 提交；同步完成 Pixnet 2 篇 dofollow 实链（已实测 HTTP 200）、YouTube 频道与 3 支繁体 Shorts、AlternativeTo 目录提交。",
+        "evidence_links": [
+          {
+            "label": "依理排盘繁体官网",
+            "url": "https://www.yilibazi.com/zh-tw/"
+          },
+          {
+            "label": "Pixnet 实链 1（2027 丁未）",
+            "url": "https://yilibazi.pixnet.net/blog/posts/967079675908209590"
+          },
+          {
+            "label": "Pixnet 实链 2（八字入门）",
+            "url": "https://yilibazi.pixnet.net/blog/posts/967080725822191595"
+          },
+          {
+            "label": "YouTube 频道（依理排盘）",
+            "url": "https://www.youtube.com/channel/UClU4coFzePBvGDqoDwLjdew"
+          },
+          {
+            "label": "YouTube Short（时间边界）",
+            "url": "https://youtu.be/ubQRQKGrxSE"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-03（计划复测）",
+        "stage": "首次跨引擎复测门禁",
+        "detail": "将在 12 月 3 日复核 GSC / Bing 收录回升情况，并用相同冻结提问词集重跑 Perplexity / ChatGPT，验证 yilibazi.com 与 Pixnet/YouTube 外链是否进入 AI 引用池。",
+        "evidence_links": []
+      }
+    ]
+  }
+}

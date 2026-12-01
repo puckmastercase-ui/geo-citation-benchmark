@@ -1,0 +1,21 @@
+{
+  "schema": "geo-citation-benchmark.anatomy.v1",
+  "sample_note": "Extracted from reachable external URLs cited for tool-intent prompts across ChatGPT, Perplexity, and Gemini (47 deduplicated URLs; 36 pages fetched cleanly).",
+  "total_unique_urls": 47,
+  "fetched_pages": 36,
+  "median_word_count": 948,
+  "median_title_chars": 56,
+  "signals_pct": {
+    "has_form_or_input": 86,
+    "has_json_ld": 81,
+    "interactive_on_page_tool": 78,
+    "visible_faq_block": 75,
+    "bilingual_en_zh_cues": 72,
+    "schema_web_or_software_application": 67,
+    "symmetric_hreflang": 56,
+    "schema_faq_page": 53,
+    "has_updated_date": 33,
+    "has_table": 25,
+    "schema_article_only": 19
+  }
+}
