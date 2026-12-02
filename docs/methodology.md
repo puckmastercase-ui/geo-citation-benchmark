@@ -9,7 +9,7 @@
 
 ## 2. Sanitization & Privacy Guarantees
 
-- All proprietary client names, competitor brands, and third-party placement vendors from the 4-month Chinese B2B corpus (`n = 15,828` responses, `135,830` normalized citations) are strictly allowlist-filtered and mapped to generic aliases (`目标品牌`, `同类竞品 A–I`, `外包渠道商甲/乙/丙`).
+- All proprietary client names, competitor brands, and third-party placement vendors from the 6-month Chinese B2B corpus (`n = 23,981` responses, `235,562` normalized citations, `2026-06` – `2026-11`) are strictly allowlist-filtered and mapped to generic aliases (`目标品牌`, `同类竞品 A–I`, `外包渠道商甲/乙/丙`).
 - Raw full-text answers and internal database snapshots are never published in this repository. Only pre-aggregated JSON metrics are distributed in `data/public-showcase.json`.
 - Conversely, `yilibazi.com` serves as our transparent, publicly named 0→1 overseas testbed documented at [https://brandwatchgeo.com/reports/yilibazi-live-log](https://brandwatchgeo.com/reports/yilibazi-live-log).
 

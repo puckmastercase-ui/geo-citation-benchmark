@@ -5,7 +5,7 @@
 Instead of placeholder scores or synthetic examples, this repository publishes sanitized JSON telemetry and reproducible structural findings from two multi-engine observation corpora:
 
 - **Global 4-Engine Corpus (`n = 365` baseline answers + `131` Perplexity traces, `236` unique domains)** across `ChatGPT`, `Perplexity`, `Gemini`, and `Bing Copilot`, plus a structural crawl of **36 cited pages** and a transparent 0→1 public testbed (`yilibazi.com`).
-- **China 4-Engine Corpus (`n = 15,828` answers, `135,830` normalized citations, `1,961` deduplicated placement articles)** across `Doubao`, `Qianwen`, `DeepSeek`, and `Yuanbao` (`2026-06` – `2026-09`), strictly anonymized at the export layer.
+- **China 4-Engine Corpus (`n = 23,981` answers, `235,562` normalized citations, `2,133` deduplicated placement articles)** across `Doubao`, `Qianwen`, `DeepSeek`, and `Yuanbao` (`2026-06` – `2026-11`, 6 continuous months), strictly anonymized at the export layer.
 
 ---
 
@@ -35,9 +35,9 @@ Instead of placeholder scores or synthetic examples, this repository publishes s
 
 ### C. China 4-Engine Divergence & Vendor ROI (`data/public-showcase.json`)
 
-- **Brand visibility diverges sharply across engines (`2026-06` → `2026-09`)**: `Doubao` rose from **72.9%** to **91.4%**, while `DeepSeek` dropped from **81.1%** to **62.2%**. Reporting a blended average hides a ~30pp split.
-- **Official brand sites account for only `0.8%`** (`1,084 / 135,830`) of citations; **99.2%** come from third-party media, social communities, comparison rankings, and complaint/risk pages.
-- **Placement volume ≠ AI citations**: Matching `1,961` deduplicated articles against `135,830` citations revealed over a **4× spread** in citation efficiency across anonymized placement vendors (**21.8%** vs. **14.6%** vs. **5.0%**).
+- **Brand visibility diverges sharply across 6 continuous months (`2026-06` → `2026-11`)**: `Doubao` peaked at **93.1%** (`2026-08`) and finished at **74.7%** (`2026-11`), while `Qianwen` fell **-40.4pp** from its **84.9%** peak (`2026-07`) to **44.5%** (`2026-11`), trailing `Yuanbao` (**67.9%**) and `DeepSeek` (**66.1%**). Blended averages mask severe engine-level shifts.
+- **Official brand sites account for only `1.4%`** (`3,337 / 235,562`) of citations; **98.6%** come from third-party media, social communities, comparison rankings, and complaint/risk pages.
+- **Placement volume ≠ AI citations**: Matching `2,133` deduplicated articles against `235,562` citations revealed a **2.4× spread** in citation efficiency across anonymized placement vendors (**27.0%** vs. **18.4%** vs. **11.1%**).
 
 ---
 

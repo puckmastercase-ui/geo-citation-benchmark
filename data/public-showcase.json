@@ -1,6 +1,6 @@
 {
   "schema": "aibrandwatch.public-showcase.v1",
-  "generated_at": "2026-11-30T14:57:37Z",
+  "generated_at": "2026-12-02T15:52:21Z",
   "brand": "AI品牌观察员 · GEO 实测台",
   "domestic": {
     "label": "国内 4 引擎 · 服装批发 B2B（全脱敏行业大样本）",
@@ -8,32 +8,34 @@
     "desensitized": true,
     "date_range": {
       "start": "2026-06-11",
-      "end": "2026-09-21",
+      "end": "2026-11-26",
       "months": [
         "2026-06",
         "2026-07",
         "2026-08",
-        "2026-09"
+        "2026-09",
+        "2026-10",
+        "2026-11"
       ]
     },
     "kpis": {
-      "total_records": 15828,
-      "valid_answers": 14966,
-      "total_citations": 135830,
-      "collection_runs": 948,
-      "unique_questions": 421,
-      "latest_month": "2026-09",
-      "latest_visibility_pct": 76.4,
-      "mom_visibility_delta_pp": -0.9,
-      "third_party_citation_pct": 99.2,
-      "official_citation_pct": 0.8
+      "total_records": 23981,
+      "valid_answers": 22968,
+      "total_citations": 235562,
+      "collection_runs": 981,
+      "unique_questions": 915,
+      "latest_month": "2026-11",
+      "latest_visibility_pct": 64.7,
+      "mom_visibility_delta_pp": -4.9,
+      "third_party_citation_pct": 98.6,
+      "official_citation_pct": 1.4
     },
     "monthly_series": [
       {
         "month": "2026-06",
         "valid_answers": 1420,
-        "overall_visibility_pct": 77.6,
-        "overall_top_pos_pct": 43.1,
+        "overall_visibility_pct": 81.1,
+        "overall_top_pos_pct": 44.4,
         "platforms": {
           "deepseek": {
             "valid_answers": 238,
@@ -43,21 +45,21 @@
           },
           "doubao": {
             "valid_answers": 590,
-            "visible_answers": 430,
-            "visibility_pct": 72.9,
-            "top_position_pct": 37.8
+            "visible_answers": 473,
+            "visibility_pct": 80.2,
+            "top_position_pct": 40.5
           },
           "qianwen": {
             "valid_answers": 329,
-            "visible_answers": 273,
-            "visibility_pct": 83.0,
-            "top_position_pct": 45.0
+            "visible_answers": 276,
+            "visibility_pct": 83.9,
+            "top_position_pct": 45.6
           },
           "yuanbao": {
             "valid_answers": 263,
-            "visible_answers": 206,
-            "visibility_pct": 78.3,
-            "top_position_pct": 49.8
+            "visible_answers": 209,
+            "visibility_pct": 79.5,
+            "top_position_pct": 50.2
           }
         }
       },
@@ -127,33 +129,97 @@
       },
       {
         "month": "2026-09",
-        "valid_answers": 3031,
-        "overall_visibility_pct": 76.4,
-        "overall_top_pos_pct": 40.6,
+        "valid_answers": 4896,
+        "overall_visibility_pct": 77.0,
+        "overall_top_pos_pct": 39.6,
         "platforms": {
           "deepseek": {
-            "valid_answers": 992,
-            "visible_answers": 617,
-            "visibility_pct": 62.2,
-            "top_position_pct": 39.0
+            "valid_answers": 1315,
+            "visible_answers": 848,
+            "visibility_pct": 64.5,
+            "top_position_pct": 40.2
           },
           "doubao": {
-            "valid_answers": 700,
-            "visible_answers": 640,
-            "visibility_pct": 91.4,
-            "top_position_pct": 39.1
+            "valid_answers": 1286,
+            "visible_answers": 1157,
+            "visibility_pct": 90.0,
+            "top_position_pct": 39.4
           },
           "qianwen": {
-            "valid_answers": 791,
-            "visible_answers": 624,
-            "visibility_pct": 78.9,
-            "top_position_pct": 44.2
+            "valid_answers": 1398,
+            "visible_answers": 1086,
+            "visibility_pct": 77.7,
+            "top_position_pct": 40.8
           },
           "yuanbao": {
-            "valid_answers": 548,
-            "visible_answers": 435,
-            "visibility_pct": 79.4,
-            "top_position_pct": 40.0
+            "valid_answers": 897,
+            "visible_answers": 678,
+            "visibility_pct": 75.6,
+            "top_position_pct": 37.2
+          }
+        }
+      },
+      {
+        "month": "2026-10",
+        "valid_answers": 2491,
+        "overall_visibility_pct": 69.6,
+        "overall_top_pos_pct": 38.7,
+        "platforms": {
+          "deepseek": {
+            "valid_answers": 968,
+            "visible_answers": 663,
+            "visibility_pct": 68.5,
+            "top_position_pct": 43.2
+          },
+          "doubao": {
+            "valid_answers": 647,
+            "visible_answers": 469,
+            "visibility_pct": 72.5,
+            "top_position_pct": 37.6
+          },
+          "qianwen": {
+            "valid_answers": 551,
+            "visible_answers": 377,
+            "visibility_pct": 68.4,
+            "top_position_pct": 33.8
+          },
+          "yuanbao": {
+            "valid_answers": 325,
+            "visible_answers": 225,
+            "visibility_pct": 69.2,
+            "top_position_pct": 35.7
+          }
+        }
+      },
+      {
+        "month": "2026-11",
+        "valid_answers": 3646,
+        "overall_visibility_pct": 64.7,
+        "overall_top_pos_pct": 39.9,
+        "platforms": {
+          "deepseek": {
+            "valid_answers": 940,
+            "visible_answers": 621,
+            "visibility_pct": 66.1,
+            "top_position_pct": 48.4
+          },
+          "doubao": {
+            "valid_answers": 1071,
+            "visible_answers": 800,
+            "visibility_pct": 74.7,
+            "top_position_pct": 39.0
+          },
+          "qianwen": {
+            "valid_answers": 741,
+            "visible_answers": 330,
+            "visibility_pct": 44.5,
+            "top_position_pct": 29.7
+          },
+          "yuanbao": {
+            "valid_answers": 894,
+            "visible_answers": 607,
+            "visibility_pct": 67.9,
+            "top_position_pct": 40.3
           }
         }
       }
@@ -162,171 +228,171 @@
       {
         "platform": "doubao",
         "label": "豆包",
-        "latest_visibility_pct": 91.4,
-        "latest_top_pos_pct": 39.1,
-        "delta_mom_pp": -1.7,
-        "cumulative_answers": 3810,
-        "cumulative_visibility_pct": 87.4
+        "latest_visibility_pct": 74.7,
+        "latest_top_pos_pct": 39.0,
+        "delta_mom_pp": 2.2,
+        "cumulative_answers": 6114,
+        "cumulative_visibility_pct": 84.4
       },
       {
         "platform": "qianwen",
         "label": "千问",
-        "latest_visibility_pct": 78.9,
-        "latest_top_pos_pct": 44.2,
-        "delta_mom_pp": 3.2,
-        "cumulative_answers": 4289,
-        "cumulative_visibility_pct": 80.7
+        "latest_visibility_pct": 44.5,
+        "latest_top_pos_pct": 29.7,
+        "delta_mom_pp": -23.9,
+        "cumulative_answers": 6188,
+        "cumulative_visibility_pct": 74.9
       },
       {
         "platform": "deepseek",
         "label": "DeepSeek",
-        "latest_visibility_pct": 62.2,
-        "latest_top_pos_pct": 39.0,
-        "delta_mom_pp": -3.4,
-        "cumulative_answers": 4105,
-        "cumulative_visibility_pct": 70.6
+        "latest_visibility_pct": 66.1,
+        "latest_top_pos_pct": 48.4,
+        "delta_mom_pp": -2.4,
+        "cumulative_answers": 6336,
+        "cumulative_visibility_pct": 69.6
       },
       {
         "platform": "yuanbao",
         "label": "元宝",
-        "latest_visibility_pct": 79.4,
-        "latest_top_pos_pct": 40.0,
-        "delta_mom_pp": -1.7,
-        "cumulative_answers": 2762,
-        "cumulative_visibility_pct": 75.6
+        "latest_visibility_pct": 67.9,
+        "latest_top_pos_pct": 40.3,
+        "delta_mom_pp": -1.3,
+        "cumulative_answers": 4330,
+        "cumulative_visibility_pct": 73.1
       }
     ],
     "source_types": [
       {
         "type": "third_party",
         "label": "第三方媒体与垂直资讯",
-        "count": 100402,
-        "pct": 73.9
+        "count": 174658,
+        "pct": 74.1
       },
       {
         "type": "social",
         "label": "社交与内容社区",
-        "count": 18123,
-        "pct": 13.3
+        "count": 31191,
+        "pct": 13.2
       },
       {
         "type": "ranking_review",
         "label": "榜单与评测对比页",
-        "count": 9253,
-        "pct": 6.8
+        "count": 14456,
+        "pct": 6.1
       },
       {
         "type": "risk_source",
         "label": "口碑投诉与风险源",
-        "count": 6968,
+        "count": 11920,
         "pct": 5.1
       },
       {
         "type": "official",
         "label": "品牌官网与自有页",
-        "count": 1084,
-        "pct": 0.8
+        "count": 3337,
+        "pct": 1.4
       }
     ],
     "platform_source_mix": [
       {
         "platform": "doubao",
         "label": "豆包",
-        "total_citations": 66163,
+        "total_citations": 95375,
         "shares_pct": {
-          "third_party": 59.3,
-          "social": 25.7,
-          "ranking_review": 9.9,
+          "third_party": 56.5,
+          "social": 30.0,
+          "ranking_review": 7.3,
           "risk_source": 3.6,
-          "official": 1.4
+          "official": 2.6
         }
       },
       {
         "platform": "qianwen",
         "label": "千问",
-        "total_citations": 14915,
+        "total_citations": 28469,
         "shares_pct": {
-          "third_party": 78.9,
-          "social": 3.6,
-          "ranking_review": 15.0,
-          "risk_source": 2.4,
-          "official": 0.1
+          "third_party": 79.1,
+          "social": 2.8,
+          "ranking_review": 13.6,
+          "risk_source": 4.3,
+          "official": 0.2
         }
       },
       {
         "platform": "deepseek",
         "label": "DeepSeek",
-        "total_citations": 52803,
+        "total_citations": 88931,
         "shares_pct": {
-          "third_party": 90.3,
-          "social": 0.9,
-          "ranking_review": 0.6,
-          "risk_source": 7.9,
-          "official": 0.2
+          "third_party": 89.3,
+          "social": 1.0,
+          "ranking_review": 1.6,
+          "risk_source": 7.8,
+          "official": 0.3
         }
       },
       {
         "platform": "yuanbao",
         "label": "元宝",
-        "total_citations": 1949,
+        "total_citations": 22787,
         "shares_pct": {
-          "third_party": 87.3,
-          "social": 4.7,
-          "ranking_review": 7.5,
-          "risk_source": 0.0,
-          "official": 0.5
+          "third_party": 82.4,
+          "social": 3.9,
+          "ranking_review": 9.5,
+          "risk_source": 1.7,
+          "official": 2.4
         }
       }
     ],
     "top_public_channels": [
       {
         "channel": "抖音",
-        "citations": 13889,
-        "share_pct": 10.2
-      },
-      {
-        "channel": "百度",
-        "citations": 6689,
-        "share_pct": 4.9
+        "citations": 24981,
+        "share_pct": 10.6
       },
       {
         "channel": "新浪网",
-        "citations": 6144,
-        "share_pct": 4.5
+        "citations": 9913,
+        "share_pct": 4.2
+      },
+      {
+        "channel": "百度",
+        "citations": 9661,
+        "share_pct": 4.1
       },
       {
         "channel": "界面新闻",
-        "citations": 5922,
-        "share_pct": 4.4
-      },
-      {
-        "channel": "搜狐网",
-        "citations": 4196,
-        "share_pct": 3.1
-      },
-      {
-        "channel": "今日头条",
-        "citations": 3157,
-        "share_pct": 2.3
-      },
-      {
-        "channel": "黑猫投诉",
-        "citations": 2210,
-        "share_pct": 1.6
+        "citations": 9595,
+        "share_pct": 4.1
       },
       {
         "channel": "知乎",
-        "citations": 2026,
-        "share_pct": 1.5
+        "citations": 8031,
+        "share_pct": 3.4
+      },
+      {
+        "channel": "搜狐网",
+        "citations": 5209,
+        "share_pct": 2.2
+      },
+      {
+        "channel": "今日头条",
+        "citations": 4690,
+        "share_pct": 2.0
+      },
+      {
+        "channel": "黑猫投诉",
+        "citations": 3352,
+        "share_pct": 1.4
       },
       {
         "channel": "网易",
-        "citations": 1121,
-        "share_pct": 0.8
+        "citations": 1222,
+        "share_pct": 0.5
       },
       {
         "channel": "微博",
-        "citations": 182,
+        "citations": 242,
         "share_pct": 0.1
       }
     ],
@@ -334,38 +400,38 @@
       {
         "alias": "目标品牌（样本主测方）",
         "is_target": true,
-        "appeared_records": 11806,
-        "presence_pct": 78.9
+        "appeared_records": 17400,
+        "presence_pct": 75.8
       },
       {
         "alias": "同类竞品 A",
         "is_target": false,
-        "appeared_records": 7193,
-        "presence_pct": 48.1
+        "appeared_records": 10689,
+        "presence_pct": 46.5
       },
       {
         "alias": "同类竞品 B",
         "is_target": false,
-        "appeared_records": 6960,
-        "presence_pct": 46.5
+        "appeared_records": 10480,
+        "presence_pct": 45.6
       },
       {
         "alias": "同类竞品 C",
         "is_target": false,
-        "appeared_records": 5264,
-        "presence_pct": 35.2
+        "appeared_records": 7960,
+        "presence_pct": 34.7
       },
       {
         "alias": "同类竞品 D",
         "is_target": false,
-        "appeared_records": 2828,
-        "presence_pct": 18.9
+        "appeared_records": 4392,
+        "presence_pct": 19.1
       },
       {
         "alias": "同类竞品 E",
         "is_target": false,
-        "appeared_records": 2102,
-        "presence_pct": 14.0
+        "appeared_records": 2990,
+        "presence_pct": 13.0
       }
     ],
     "vendor_efficiency": [
@@ -373,22 +439,22 @@
         "vendor_alias": "外包渠道商甲",
         "published_rows": 248,
         "unique_articles": 248,
-        "cited_articles": 54,
-        "citation_rate_pct": 21.8
+        "cited_articles": 67,
+        "citation_rate_pct": 27.0
       },
       {
         "vendor_alias": "外包渠道商乙",
         "published_rows": 1109,
         "unique_articles": 1109,
-        "cited_articles": 162,
-        "citation_rate_pct": 14.6
+        "cited_articles": 204,
+        "citation_rate_pct": 18.4
       },
       {
         "vendor_alias": "外包渠道商丙",
-        "published_rows": 604,
-        "unique_articles": 604,
-        "cited_articles": 30,
-        "citation_rate_pct": 5.0
+        "published_rows": 776,
+        "unique_articles": 776,
+        "cited_articles": 86,
+        "citation_rate_pct": 11.1
       }
     ]
   },
