@@ -1,6 +1,6 @@
 {
   "schema": "aibrandwatch.public-showcase.v1",
-  "generated_at": "2026-12-02T15:52:21Z",
+  "generated_at": "2026-12-02T16:35:45Z",
   "brand": "AI品牌观察员 · GEO 实测台",
   "domestic": {
     "label": "国内 4 引擎 · 服装批发 B2B（全脱敏行业大样本）",
@@ -344,6 +344,190 @@
         }
       }
     ],
+    "source_types_v2": [
+      {
+        "type": "app_store",
+        "label": "应用商店与下载站",
+        "count": 35293,
+        "pct": 15.0
+      },
+      {
+        "type": "media",
+        "label": "新闻媒体与财经资讯",
+        "count": 34330,
+        "pct": 14.6
+      },
+      {
+        "type": "ugc_video",
+        "label": "短视频内容生态",
+        "count": 22481,
+        "pct": 9.5
+      },
+      {
+        "type": "other",
+        "label": "其他长尾外部源",
+        "count": 20062,
+        "pct": 8.5
+      },
+      {
+        "type": "wiki_firm",
+        "label": "百科与企业信用库",
+        "count": 17030,
+        "pct": 7.2
+      },
+      {
+        "type": "competitor",
+        "label": "同类竞品站（已脱敏）",
+        "count": 16067,
+        "pct": 6.8
+      },
+      {
+        "type": "own_earned",
+        "label": "自然口碑与非付费引用",
+        "count": 15720,
+        "pct": 6.7
+      },
+      {
+        "type": "complaint",
+        "label": "消费投诉与维权源",
+        "count": 12396,
+        "pct": 5.3
+      },
+      {
+        "type": "ugc_social",
+        "label": "图文社媒社区",
+        "count": 9800,
+        "pct": 4.2
+      },
+      {
+        "type": "own_pr",
+        "label": "商业投放发稿命中（own_pr）",
+        "count": 9739,
+        "pct": 4.1
+      },
+      {
+        "type": "industry_vertical",
+        "label": "垂直行业资讯门户",
+        "count": 8350,
+        "pct": 3.5
+      },
+      {
+        "type": "qna",
+        "label": "问答与经验社区",
+        "count": 8194,
+        "pct": 3.5
+      },
+      {
+        "type": "ranking_guide",
+        "label": "榜单与选购评测页",
+        "count": 4950,
+        "pct": 2.1
+      },
+      {
+        "type": "marketplace",
+        "label": "综合电商与货盘平台",
+        "count": 4864,
+        "pct": 2.1
+      },
+      {
+        "type": "owned",
+        "label": "品牌官网与官方页（owned）",
+        "count": 4237,
+        "pct": 1.8
+      },
+      {
+        "type": "competitor_earned",
+        "label": "competitor_earned",
+        "count": 3591,
+        "pct": 1.5
+      },
+      {
+        "type": "software_vendor",
+        "label": "商家服务软件与SaaS页",
+        "count": 3585,
+        "pct": 1.5
+      },
+      {
+        "type": "blog_tech",
+        "label": "blog_tech",
+        "count": 3342,
+        "pct": 1.4
+      },
+      {
+        "type": "buying_guide",
+        "label": "buying_guide",
+        "count": 1284,
+        "pct": 0.5
+      },
+      {
+        "type": "review",
+        "label": "review",
+        "count": 247,
+        "pct": 0.1
+      }
+    ],
+    "platform_source_v2": [
+      {
+        "platform": "doubao",
+        "label": "豆包",
+        "total_citations": 95375,
+        "shares_pct": {
+          "app_store": 12.5,
+          "media": 12.5,
+          "ugc_video": 23.0,
+          "other": 6.7,
+          "wiki_firm": 2.2,
+          "competitor": 8.6,
+          "own_earned": 10.8,
+          "complaint": 3.7
+        }
+      },
+      {
+        "platform": "qianwen",
+        "label": "千问",
+        "total_citations": 28469,
+        "shares_pct": {
+          "app_store": 18.5,
+          "media": 18.7,
+          "ugc_video": 0.3,
+          "other": 7.5,
+          "wiki_firm": 11.5,
+          "competitor": 2.2,
+          "own_earned": 4.5,
+          "complaint": 4.3
+        }
+      },
+      {
+        "platform": "deepseek",
+        "label": "DeepSeek",
+        "total_citations": 88931,
+        "shares_pct": {
+          "app_store": 18.6,
+          "media": 16.5,
+          "ugc_video": 0.5,
+          "other": 8.7,
+          "wiki_firm": 11.7,
+          "competitor": 6.0,
+          "own_earned": 3.5,
+          "complaint": 8.2
+        }
+      },
+      {
+        "platform": "yuanbao",
+        "label": "元宝",
+        "total_citations": 22787,
+        "shares_pct": {
+          "app_store": 6.9,
+          "media": 10.8,
+          "ugc_video": 0.0,
+          "other": 16.8,
+          "wiki_firm": 5.4,
+          "competitor": 8.6,
+          "own_earned": 4.4,
+          "complaint": 1.6
+        }
+      }
+    ],
     "top_public_channels": [
       {
         "channel": "抖音",
@@ -434,6 +618,324 @@
         "presence_pct": 13.0
       }
     ],
+    "brand_radar": {
+      "category_scope": "行业词",
+      "axes": [
+        "提及率",
+        "靠前度",
+        "正面率",
+        "提及强度",
+        "极前位率"
+      ],
+      "brands": [
+        {
+          "alias": "目标品牌（样本主测方）",
+          "is_target": true,
+          "mentions": 7094,
+          "avg_mention_count": 3.74,
+          "dims": {
+            "提及率": 73.9,
+            "靠前度": 77.8,
+            "正面率": 73.5,
+            "提及强度": 74.8,
+            "极前位率": 37.3
+          }
+        },
+        {
+          "alias": "同类竞品 A",
+          "is_target": false,
+          "mentions": 5917,
+          "avg_mention_count": 3.26,
+          "dims": {
+            "提及率": 61.7,
+            "靠前度": 66.7,
+            "正面率": 55.5,
+            "提及强度": 65.2,
+            "极前位率": 19.2
+          }
+        },
+        {
+          "alias": "同类竞品 B",
+          "is_target": false,
+          "mentions": 5704,
+          "avg_mention_count": 2.34,
+          "dims": {
+            "提及率": 59.5,
+            "靠前度": 67.6,
+            "正面率": 49.7,
+            "提及强度": 46.7,
+            "极前位率": 8.3
+          }
+        },
+        {
+          "alias": "同类竞品 C",
+          "is_target": false,
+          "mentions": 4942,
+          "avg_mention_count": 1.96,
+          "dims": {
+            "提及率": 51.5,
+            "靠前度": 63.3,
+            "正面率": 47.0,
+            "提及强度": 39.3,
+            "极前位率": 8.8
+          }
+        }
+      ]
+    },
+    "asom": {
+      "category_scope": "行业词",
+      "samples_total": 10227,
+      "samples_valid": 9594,
+      "excluded_pct": 6.2,
+      "exclusions_by_code": {
+        "captcha": 314,
+        "model_refused": 229,
+        "answer_not_rendered": 34,
+        "ui_noise": 26,
+        "rate_limited": 12,
+        "clarify_back": 9,
+        "collection_failed": 3,
+        "refs_empty_retry": 3,
+        "empty_answer": 2,
+        "quota_exhausted": 1
+      },
+      "per_platform": [
+        {
+          "platform": "deepseek",
+          "label": "DeepSeek",
+          "valid_samples": 2738,
+          "structure_pct": 2.9,
+          "excluded_pct": 0.9
+        },
+        {
+          "platform": "doubao",
+          "label": "豆包",
+          "valid_samples": 2624,
+          "structure_pct": 66.1,
+          "excluded_pct": 5.7
+        },
+        {
+          "platform": "qianwen",
+          "label": "千问",
+          "valid_samples": 2321,
+          "structure_pct": 26.8,
+          "excluded_pct": 15.8
+        },
+        {
+          "platform": "yuanbao",
+          "label": "元宝",
+          "valid_samples": 1911,
+          "structure_pct": 49.8,
+          "excluded_pct": 0.7
+        }
+      ],
+      "brands": [
+        {
+          "alias": "目标品牌（样本主测方）",
+          "is_target": true,
+          "share_pct": 28.76,
+          "flat_share_pct": 21.9,
+          "delta_pp": 6.86,
+          "avg_rank": 1.52,
+          "tier": "头部级"
+        },
+        {
+          "alias": "同类竞品 A",
+          "is_target": false,
+          "share_pct": 19.75,
+          "flat_share_pct": 18.27,
+          "delta_pp": 1.48,
+          "avg_rank": 2.55,
+          "tier": "竞争级"
+        },
+        {
+          "alias": "同类竞品 B",
+          "is_target": false,
+          "share_pct": 17.75,
+          "flat_share_pct": 17.61,
+          "delta_pp": 0.14,
+          "avg_rank": 2.56,
+          "tier": "竞争级"
+        },
+        {
+          "alias": "同类竞品 C",
+          "is_target": false,
+          "share_pct": 13.57,
+          "flat_share_pct": 15.26,
+          "delta_pp": -1.69,
+          "avg_rank": 3.53,
+          "tier": "竞争级"
+        },
+        {
+          "alias": "同类竞品 D",
+          "is_target": false,
+          "share_pct": 6.98,
+          "flat_share_pct": 8.61,
+          "delta_pp": -1.62,
+          "avg_rank": 4.11,
+          "tier": "长尾级"
+        },
+        {
+          "alias": "同类竞品 E",
+          "is_target": false,
+          "share_pct": 3.85,
+          "flat_share_pct": 5.5,
+          "delta_pp": -1.65,
+          "avg_rank": 5.04,
+          "tier": "长尾级"
+        }
+      ]
+    },
+    "decision_stages": [
+      {
+        "stage": "未标注",
+        "valid_answers": 7325,
+        "visibility_pct": 68.2,
+        "negative_pct": 12.5
+      },
+      {
+        "stage": "采购",
+        "valid_answers": 6872,
+        "visibility_pct": 78.7,
+        "negative_pct": 1.5
+      },
+      {
+        "stage": "认知",
+        "valid_answers": 5551,
+        "visibility_pct": 76.0,
+        "negative_pct": 7.8
+      },
+      {
+        "stage": "比较",
+        "valid_answers": 2281,
+        "visibility_pct": 80.5,
+        "negative_pct": 2.2
+      },
+      {
+        "stage": "风险排除",
+        "valid_answers": 939,
+        "visibility_pct": 97.2,
+        "negative_pct": 36.3
+      }
+    ],
+    "category_visibility": [
+      {
+        "category": "行业词",
+        "valid_answers": 10159,
+        "visibility_pct": 70.4
+      },
+      {
+        "category": "市场词",
+        "valid_answers": 5500,
+        "visibility_pct": 67.3
+      },
+      {
+        "category": "品牌词",
+        "valid_answers": 5162,
+        "visibility_pct": 94.4
+      },
+      {
+        "category": "竞争词",
+        "valid_answers": 1740,
+        "visibility_pct": 78.6
+      },
+      {
+        "category": "品类词",
+        "valid_answers": 204,
+        "visibility_pct": 46.1
+      },
+      {
+        "category": "竞品词",
+        "valid_answers": 200,
+        "visibility_pct": 95.0
+      }
+    ],
+    "measurement_benchmark": {
+      "locked_unit": "词类 × 平台 × ISO周",
+      "units_total": 337,
+      "units_ge30": 224,
+      "ge30_rate_pct": 66.5,
+      "n_median_per_week": 58,
+      "appendix_a": [
+        [
+          5,
+          15.0,
+          24.0
+        ],
+        [
+          10,
+          10.0,
+          16.0
+        ],
+        [
+          30,
+          6.0,
+          8.0
+        ],
+        [
+          60,
+          4.0,
+          5.0
+        ],
+        [
+          100,
+          2.0,
+          2.0
+        ]
+      ],
+      "horizons": [
+        {
+          "weeks": 1,
+          "n": 58,
+          "mde_pp": 26.0,
+          "mde_pp_low_base": 15.6,
+          "band": [
+            4.1,
+            5.2
+          ]
+        },
+        {
+          "weeks": 2,
+          "n": 116,
+          "mde_pp": 18.4,
+          "mde_pp_low_base": 11.0,
+          "band": [
+            2.0,
+            2.0
+          ]
+        },
+        {
+          "weeks": 4,
+          "n": 232,
+          "mde_pp": 13.0,
+          "mde_pp_low_base": 7.8,
+          "band": [
+            2.0,
+            2.0
+          ]
+        },
+        {
+          "weeks": 8,
+          "n": 464,
+          "mde_pp": 9.2,
+          "mde_pp_low_base": 5.5,
+          "band": [
+            2.0,
+            2.0
+          ]
+        },
+        {
+          "weeks": 13,
+          "n": 754,
+          "mde_pp": 7.2,
+          "mde_pp_low_base": 4.3,
+          "band": [
+            2.0,
+            2.0
+          ]
+        }
+      ]
+    },
     "vendor_efficiency": [
       {
         "vendor_alias": "外包渠道商甲",

@@ -33,10 +33,11 @@ Instead of placeholder scores or synthetic examples, this repository publishes s
 | **Perplexity EN vs. ZH** | 10 | **18.2%** | Perplexity averages **19.6 citations** in ZH-TW |
 | **All Engines: Tool vs. Knowledge Prompts** | 28 | **11.6%** | Separate interactive tool landing pages from KB articles |
 
-### C. China 4-Engine Divergence & Vendor ROI (`data/public-showcase.json`)
+### C. China 4-Engine Divergence, ASoM & Vendor ROI (`data/public-showcase.json`)
 
 - **Brand visibility diverges sharply across 6 continuous months (`2026-06` → `2026-11`)**: `Doubao` peaked at **93.1%** (`2026-08`) and finished at **74.7%** (`2026-11`), while `Qianwen` fell **-40.4pp** from its **84.9%** peak (`2026-07`) to **44.5%** (`2026-11`), trailing `Yuanbao` (**67.9%**) and `DeepSeek` (**66.1%**). Blended averages mask severe engine-level shifts.
-- **Official brand sites account for only `1.4%`** (`3,337 / 235,562`) of citations; **98.6%** come from third-party media, social communities, comparison rankings, and complaint/risk pages.
+- **ASoM weighted share vs. list structure (`n = 9,594` pure industry prompts)**: Target position-weighted ASoM is **28.76%** vs. **21.90%** unweighted (**+6.86pp**), yet ranked-list formatting (`structure_pct`) drops from **66.1%** (`Doubao`) and **49.8%** (`Yuanbao`) to **26.8%** (`Qianwen`, **15.8%** silent exclusion rate) and **2.9%** (`DeepSeek`, 97% prose).
+- **Granular 15+ category citations (`n = 235,562`) & stage risk**: Top buckets are `app_store` (**15.0%**), `media` (**14.6%**), `ugc_video` (**9.5%** — **23.0%** inside Doubao vs. &lt;0.5% elsewhere), `wiki_firm` (**7.2%**), and `complaint` (**5.3%** — **8.2%** in DeepSeek), while official brand sites account for only **1.4%–1.8%**. Risk-elimination prompts (`n=939`) show **97.2%** brand presence alongside **36.3%** negative sentiment.
 - **Placement volume ≠ AI citations**: Matching `2,133` deduplicated articles against `235,562` citations revealed a **2.4× spread** in citation efficiency across anonymized placement vendors (**27.0%** vs. **18.4%** vs. **11.1%**).
 
 ---
@@ -55,6 +56,8 @@ Instead of placeholder scores or synthetic examples, this repository publishes s
 
 - **English Benchmark Overview**: [https://brandwatchgeo.com/en/](https://brandwatchgeo.com/en/)
 - **Interactive 6-Point GEO Readiness Self-Check**: [https://brandwatchgeo.com/methodology](https://brandwatchgeo.com/methodology)
+- **GEO Sample Size & MDE Significance Calculator**: [https://brandwatchgeo.com/tools/geo-sample-calculator](https://brandwatchgeo.com/tools/geo-sample-calculator)
+- **ASoM, 15-Class Source Breakdown & Stage Risk Report**: [https://brandwatchgeo.com/reports/asom-and-source-anatomy](https://brandwatchgeo.com/reports/asom-and-source-anatomy)
 - **36-Page Citation Anatomy Breakdown (繁/簡中)**: [https://brandwatchgeo.com/reports/cited-page-anatomy](https://brandwatchgeo.com/reports/cited-page-anatomy)
 - **Live 0→1 Case Log (`yilibazi.com`)**: [https://brandwatchgeo.com/reports/yilibazi-live-log](https://brandwatchgeo.com/reports/yilibazi-live-log)
 - **Raw Machine-Readable Digest**: [https://brandwatchgeo.com/llms-full.txt](https://brandwatchgeo.com/llms-full.txt)
