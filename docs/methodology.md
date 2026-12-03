@@ -1,20 +1,33 @@
-# Methodology & Anonymization Contract / 方法論與脫敏口徑
+# Methodology & Anonymization Contract / GEO-Knowhow v1.9 四關三態標準與脫敏口徑
 
-## 1. Measurable 4-Step GEO Loop
+## 1. GEO-Knowhow v1.9: Four-Gate Three-State Evidence Standard
 
-1. **Harvest real prompts**: Collect actual buyer/developer queries from Google/Bing Autocomplete and Search Console queries instead of inventing keyword lists. Label prompts by language (`en`, `zh`, `zh_tw`) and intent (`tool` vs. `kb`).
-2. **Browser-level multi-engine capture**: Record raw answers and extracted citation URLs across global engines (`ChatGPT`, `Perplexity`, `Gemini`, `Bing Copilot`) and domestic Chinese engines (`Doubao`, `Qianwen`, `DeepSeek`, `Yuanbao`). Treat small subsets (`n < 30`) explicitly as observational.
-3. **Audit gap vs. cited morphology**: Compare target landing pages against the structural signals of cited pages (`WebApplication` + `FAQPage` JSON-LD, interactive on-page calculator/checker, symmetric `hreflang`, and external editorial/media citations).
-4. **Frozen-set retest**: Re-run the exact same frozen prompt set 7–14 days after technical fixes or off-site entity/backlink updates alongside Search Console and IndexNow tracking.
+Rather than computing a misleading `0–100` black-box composite score, every round audits four sequential gates and assigns each gate strictly one of three transparent states: **`Passed` (`已达标`)**, **`Gap` (`有缺口`)**, or **`Unknown` (`未知待核`)**. Missing data is never zero-filled.
 
-## 2. Sanitization & Privacy Guarantees
+| Gate | Core Audit Object | Hard Boundaries & Red Lines |
+| --- | --- | --- |
+| **Gate 1 · Discoverable** (`查得到`) | Page crawlability, indexation, and Search Console impressions/clicks & Query Groups (`>100` tiers) | Unknown referrer splits stay `unknown`; aggregated webmaster stats never replace frozen-prompt tests |
+| **Gate 2 · Nominated in Prose** (`正文被提名`) | Separates **citation-only without body nomination** from explicit in-prose nomination and #1 top-pick stability | High mention rate ≠ #1 recommendation; single-run swings up to 66.7% across repeats |
+| **Gate 3 · Partitioned & Multi-Source Verifiable** (`分区且多源可核`) | Enforces three-zone governance: **Verifiable Facts / Independent Third-Party Reviews / Commercial Marketing** | Zero source seeding (fabricated authors/sources or disguised fake-independent review sites) |
+| **Gate 4 · Organic vs. Commercial Accounting** (`自然与商业分账`) | Tracks organic answers, paid chat ads, e-commerce/affiliate links, and leads in independent denominators | Shopping/affiliate cards never count toward organic GEO visibility |
+
+## 2. Standard 4-Step Execution Loop
+
+1. **Harvest stratified prompts**: Stratify real buyer prompts into Fact / Comparison / Risk-Exclusion / Purchase across `en`, `zh`, and `zh_tw`. Exclude failures/truncations from valid denominators.
+2. **Capture multi-engine & quantify uncertainty**: Verify citation availability empirically per batch (`citation_available` vs `unknown`), compute #1-pick flip rates, and validate sample power with the [MDE Significance Calculator](https://brandwatchgeo.com/tools/geo-sample-calculator).
+3. **Remediate landing pages & partitioned off-site evidence**: Align pages with verified citation morphology (`WebApplication` + `FAQPage` JSON-LD, interactive on-page utility, symmetric `hreflang`, explicit fit/non-fit boundaries) and build authentic third-party/video/media citations matching target engine pools.
+4. **Same-condition frozen-set retest**: Vary one major lever per cycle, re-run identical frozen prompts once search windows stabilize, and separate organic vs. commercial business telemetry.
+
+## 3. Sanitization & Privacy Guarantees
 
 - All proprietary client names, competitor brands, and third-party placement vendors from the 6-month Chinese B2B corpus (`n = 23,981` responses, `235,562` normalized citations, `2026-06` – `2026-11`) are strictly allowlist-filtered and mapped to generic aliases (`目标品牌`, `同类竞品 A–I`, `外包渠道商甲/乙/丙`).
-- Raw full-text answers and internal database snapshots are never published in this repository. Only pre-aggregated JSON metrics are distributed in `data/public-showcase.json`.
+- All 4 consumer brands in the `2026-12-03` 168-run Robot Vacuum benchmark (`data/robot-vacuum-168-benchmark.json`) are strictly anonymized as **`头部品牌 A / B / C / D`**, while keeping category (`扫地机器人`) and AI engine telemetry (`Yuanbao`, `Doubao`, `Qianwen`, `DeepSeek`) transparent.
+- Raw full-text answers and internal database snapshots are never published in this repository.
 - Conversely, `yilibazi.com` serves as our transparent, publicly named 0→1 overseas testbed documented at [https://brandwatchgeo.com/reports/yilibazi-live-log](https://brandwatchgeo.com/reports/yilibazi-live-log).
 
-## 3. Online Interactive Tools
+## 4. Online Interactive Tools
 
-- **6-Point GEO Readiness Self-Check**: [https://brandwatchgeo.com/methodology](https://brandwatchgeo.com/methodology)
+- **v1.9 Four-Gate Three-State Self-Check & Printable A4 Sheet**: [https://brandwatchgeo.com/methodology](https://brandwatchgeo.com/methodology)
+- **GEO Sample Size & MDE Significance Calculator**: [https://brandwatchgeo.com/tools/geo-sample-calculator](https://brandwatchgeo.com/tools/geo-sample-calculator)
 - **Live Dual-Market Dashboard**: [https://brandwatchgeo.com/](https://brandwatchgeo.com/)
 - **English Benchmark Overview**: [https://brandwatchgeo.com/en/](https://brandwatchgeo.com/en/)

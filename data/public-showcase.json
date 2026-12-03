@@ -1,7 +1,8 @@
 {
   "schema": "aibrandwatch.public-showcase.v1",
-  "generated_at": "2026-12-02T16:35:45Z",
+  "generated_at": "2026-12-03T15:25:41Z",
   "brand": "AI品牌观察员 · GEO 实测台",
+  "method_version": "GEO-Knowhow v1.9",
   "domestic": {
     "label": "国内 4 引擎 · 服装批发 B2B（全脱敏行业大样本）",
     "industry": "服饰供应链 / 女装批发平台",
@@ -1248,9 +1249,9 @@
         "evidence_links": []
       },
       {
-        "date": "2026-11-27",
-        "stage": "站内收口与站外台湾生态实链建设",
-        "detail": "上线 sitemap 瘦身（181→132 URL）、繁体 CTR 改写与天乙贵人速查工具并完成 Google IndexNow 提交；同步完成 Pixnet 2 篇 dofollow 实链（已实测 HTTP 200）、YouTube 频道与 3 支繁体 Shorts、AlternativeTo 目录提交。",
+        "date": "2026-11-18 ~ 11-27",
+        "stage": "D7 首波面板突破 + 站内收口与台湾实链",
+        "detail": "11/18 Perplexity 24 题面板命中由 0/24 升至 2/24（均为同题仅挂链接未见正文品牌提名）；11/27 完成 sitemap 瘦身（181→132）、繁中速查器上线，及 Pixnet 2 篇 dofollow 实链、YouTube 频道与 3 支繁中 Shorts、AlternativeTo 提交。",
         "evidence_links": [
           {
             "label": "依理排盘繁体官网",
@@ -1275,11 +1276,229 @@
         ]
       },
       {
-        "date": "2026-12-03（计划复测）",
-        "stage": "首次跨引擎复测门禁",
-        "detail": "将在 12 月 3 日复核 GSC / Bing 收录回升情况，并用相同冻结提问词集重跑 Perplexity / ChatGPT，验证 yilibazi.com 与 Pixnet/YouTube 外链是否进入 AI 引用池。",
+        "date": "2026-12-03（阶段核查）",
+        "stage": "搜索回归 + 站内行为验证（跨引擎 AI 复测待执行）",
+        "detail": "132 条 sitemap 维持 112 条已收录（Discovered 14→11）；GSC 近 56 天 148 曝光 / 0 点击 / 均位 18.6；Bing 近 7 天 90 曝光 / 5 点击；近 7 日站内浏览 269、排盘 28（11-29 起 3→5→8→7 连续发生），结账点击 1（≠ 成交）。新一轮跨引擎 AI 复测标为待执行。",
         "evidence_links": []
       }
     ]
+  },
+  "robot_vacuum_v19": {
+    "label": "消费高客单 4 引擎 · 扫地机器人 168 次新边界实测（品牌已脱敏）",
+    "category": "扫地机器人",
+    "method_version": "GEO-Knowhow v1.9",
+    "date": "2026-12-03",
+    "desensitized": true,
+    "kpis": {
+      "total_records": 168,
+      "valid_answers": 168,
+      "per_platform": 42,
+      "excluded": 0
+    },
+    "gates": [
+      {
+        "gate": "第一关 · 查得到",
+        "status": "已达标",
+        "summary": "四平台 168/168 完整返回有效回答；豆包前端 DOM 引用为 0，按规范记 unknown 不补零。"
+      },
+      {
+        "gate": "第二关 · 正文被提名",
+        "status": "有缺口",
+        "summary": "同题 5 轮首推最高翻转 66.7%（元宝 8/12），并抓到“引用品牌域/评测页但正文未提名”漏损。"
+      },
+      {
+        "gate": "第三关 · 分区且多源可核",
+        "status": "已达标",
+        "summary": "第三方拆机/消协依据提及 91.7%（33/36），短板披露 63.9%（23/36），宽句式识别自宣局限 77.8%（28/36）。"
+      },
+      {
+        "gate": "第四关 · 自然与商业分账",
+        "status": "有缺口",
+        "summary": "下单/比价 95.8%（23/24）触发电商引导，显式披露商业属性仅 4.3%（1/23）；元宝含 264 条电商目录与联盟导购链接。"
+      }
+    ],
+    "brands": [
+      {
+        "alias": "头部品牌 A",
+        "mention_pct": 93.5,
+        "top_pick_pct": 47.6,
+        "top_pick_hits": "80/168",
+        "platforms": {
+          "doubao": [
+            83.3,
+            47.6
+          ],
+          "deepseek": [
+            95.2,
+            47.6
+          ],
+          "qianwen": [
+            97.6,
+            40.5
+          ],
+          "yuanbao": [
+            97.6,
+            54.8
+          ]
+        }
+      },
+      {
+        "alias": "头部品牌 B",
+        "mention_pct": 86.9,
+        "top_pick_pct": 29.2,
+        "top_pick_hits": "49/168",
+        "platforms": {
+          "doubao": [
+            78.6,
+            28.6
+          ],
+          "deepseek": [
+            97.6,
+            38.1
+          ],
+          "qianwen": [
+            95.2,
+            31.0
+          ],
+          "yuanbao": [
+            76.2,
+            19.0
+          ]
+        }
+      },
+      {
+        "alias": "头部品牌 C",
+        "mention_pct": 81.0,
+        "top_pick_pct": 18.5,
+        "top_pick_hits": "31/168",
+        "platforms": {
+          "doubao": [
+            76.2,
+            14.3
+          ],
+          "deepseek": [
+            83.3,
+            14.3
+          ],
+          "qianwen": [
+            92.9,
+            26.2
+          ],
+          "yuanbao": [
+            71.4,
+            19.0
+          ]
+        }
+      },
+      {
+        "alias": "头部品牌 D",
+        "mention_pct": 67.3,
+        "top_pick_pct": 2.4,
+        "top_pick_hits": "4/168",
+        "platforms": {
+          "doubao": [
+            52.4,
+            0.0
+          ],
+          "deepseek": [
+            71.4,
+            0.0
+          ],
+          "qianwen": [
+            76.2,
+            2.4
+          ],
+          "yuanbao": [
+            69.0,
+            7.1
+          ]
+        }
+      }
+    ],
+    "stability": [
+      {
+        "platform": "yuanbao",
+        "label": "元宝",
+        "top_flip_rate_pct": 66.7,
+        "top_flips": "8/12",
+        "citation_available": true,
+        "note": "全量提及与列表易翻牌"
+      },
+      {
+        "platform": "doubao",
+        "label": "豆包",
+        "top_flip_rate_pct": 50.0,
+        "top_flips": "6/12",
+        "citation_available": false,
+        "note": "11/25 起前端 DOM 无外链，记 unknown"
+      },
+      {
+        "platform": "qianwen",
+        "label": "千问",
+        "top_flip_rate_pct": 25.0,
+        "top_flips": "3/12",
+        "citation_available": true,
+        "note": "视频与信息流引用丰富（42/42）"
+      },
+      {
+        "platform": "deepseek",
+        "label": "DeepSeek",
+        "top_flip_rate_pct": 16.7,
+        "top_flips": "2/12",
+        "citation_available": true,
+        "note": "采用同会话连续提问（new_chat=False）约束"
+      }
+    ],
+    "engine_sources": [
+      {
+        "platform": "DeepSeek",
+        "ecosystem": "图文评测 + 科技门户 + 央媒/维权",
+        "top_domains": [
+          "post.smzdm.com (44)",
+          "sina.cn (38)",
+          "m.mydrivers.com (36)",
+          "tech.cnr.cn (22)",
+          "workercn.cn (21)"
+        ],
+        "commercial_links": 0
+      },
+      {
+        "platform": "千问",
+        "ecosystem": "视频社区 + 信息流内容池",
+        "top_domains": [
+          "bilibili.com (123)",
+          "page.sm.cn (56)",
+          "roll.sohu.com (51)",
+          "douyin.com (48)",
+          "toutiao.com (32)",
+          "xiaohongshu.com (19)"
+        ],
+        "commercial_links": 0
+      },
+      {
+        "platform": "元宝",
+        "ecosystem": "电商目录/联盟导购 + 资讯 + 微信公众号",
+        "top_domains": [
+          "dir.jd.com (175)",
+          "sina.cn (123)",
+          "post.smzdm.com (88)",
+          "mp.weixin.qq.com (87)",
+          "union-click.jd.com (62)",
+          "s.click.taobao.com (27)"
+        ],
+        "commercial_links": 264
+      },
+      {
+        "platform": "豆包",
+        "ecosystem": "DOM 引用不可观测（unknown，绝不补零）",
+        "top_domains": [],
+        "commercial_links": null
+      }
+    ],
+    "video_anchors": {
+      "video_or_teardown_pct": 52.8,
+      "practical_teardown_pct": 72.2,
+      "cited_video_domain_pct": 40.7
+    }
   }
 }

@@ -40,6 +40,14 @@ Instead of placeholder scores or synthetic examples, this repository publishes s
 - **Granular 15+ category citations (`n = 235,562`) & stage risk**: Top buckets are `app_store` (**15.0%**), `media` (**14.6%**), `ugc_video` (**9.5%** — **23.0%** inside Doubao vs. &lt;0.5% elsewhere), `wiki_firm` (**7.2%**), and `complaint` (**5.3%** — **8.2%** in DeepSeek), while official brand sites account for only **1.4%–1.8%**. Risk-elimination prompts (`n=939`) show **97.2%** brand presence alongside **36.3%** negative sentiment.
 - **Placement volume ≠ AI citations**: Matching `2,133` deduplicated articles against `235,562` citations revealed a **2.4× spread** in citation efficiency across anonymized placement vendors (**27.0%** vs. **18.4%** vs. **11.1%**).
 
+### D. 168-Run Robot Vacuum Stability & v1.9 Four-Gate Benchmark (`data/robot-vacuum-168-benchmark.json`)
+
+- **First complete `GEO-Knowhow v1.9` audit (`n = 168`, 42 structured prompts × 4 China engines on `2026-12-03`, Brands A–D anonymized)**:
+  - **Gate 1 (Discoverable) = `Passed`**: `168/168` valid answers (`Doubao` stopped rendering DOM citation links after `2026-11-25`, marked `unknown` rather than `0`).
+  - **Gate 2 (Nominated in Prose) = `Gap`**: #1-pick flips across 5 identical repeats hit **66.7%** (`Yuanbao`, 8/12), **50.0%** (`Doubao`, 6/12), **25.0%** (`Qianwen`, 3/12), and **16.7%** (`DeepSeek`, same-session `new_chat=False`). Brand D gets mentioned in **67.3%** of answers yet wins #1 only **2.4%** (`0.0%` in Doubao & DeepSeek), and multiple runs show *citation URL present without body nomination*.
+  - **Gate 3 (Partitioned & Multi-Source Verifiable) = `Passed`**: **91.7%** (`33/36`) cite independent teardown / consumer-association evidence and **63.9%** disclose non-fit limitations.
+  - **Gate 4 (Organic vs. Commercial Split) = `Gap`**: Purchase/comparison prompts trigger e-commerce/affiliate funnels in **95.8%** (`23/24`) of answers yet disclose commercial nature in only **4.3%** (`1/23`).
+
 ---
 
 ## 2. Files in This Repository
@@ -48,15 +56,17 @@ Instead of placeholder scores or synthetic examples, this repository publishes s
 | --- | --- |
 | `data/public-showcase.json` | Sanitized telemetry payload powering [brandwatchgeo.com](https://brandwatchgeo.com/) |
 | `data/cited-page-anatomy-36.json` | Machine-readable structural signal summary of 36 cited pages |
-| `docs/methodology.md` | Measurement workflow and strict anonymization rules |
+| `data/robot-vacuum-168-benchmark.json` | Anonymized 168-run 4-engine stability & v1.9 Four-Gate telemetry |
+| `docs/methodology.md` | **GEO-Knowhow v1.9** Four-Gate Three-State standard & anonymization rules |
 
 ---
 
 ## 3. Interactive Tools & Full Reports
 
 - **English Benchmark Overview**: [https://brandwatchgeo.com/en/](https://brandwatchgeo.com/en/)
-- **Interactive 6-Point GEO Readiness Self-Check**: [https://brandwatchgeo.com/methodology](https://brandwatchgeo.com/methodology)
+- **v1.9 Four-Gate Self-Check & Printable A4 One-Pager**: [https://brandwatchgeo.com/methodology](https://brandwatchgeo.com/methodology)
 - **GEO Sample Size & MDE Significance Calculator**: [https://brandwatchgeo.com/tools/geo-sample-calculator](https://brandwatchgeo.com/tools/geo-sample-calculator)
+- **168-Run v1.9 Four-Gate Benchmark Report (Anonymized)**: [https://brandwatchgeo.com/reports/robot-vacuum-v19-benchmark](https://brandwatchgeo.com/reports/robot-vacuum-v19-benchmark)
 - **ASoM, 15-Class Source Breakdown & Stage Risk Report**: [https://brandwatchgeo.com/reports/asom-and-source-anatomy](https://brandwatchgeo.com/reports/asom-and-source-anatomy)
 - **36-Page Citation Anatomy Breakdown (繁/簡中)**: [https://brandwatchgeo.com/reports/cited-page-anatomy](https://brandwatchgeo.com/reports/cited-page-anatomy)
 - **Live 0→1 Case Log (`yilibazi.com`)**: [https://brandwatchgeo.com/reports/yilibazi-live-log](https://brandwatchgeo.com/reports/yilibazi-live-log)
