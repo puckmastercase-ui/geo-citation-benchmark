@@ -14,14 +14,14 @@ Rather than computing a misleading `0–100` black-box composite score, every ro
 ## 2. Standard 4-Step Execution Loop
 
 1. **Harvest stratified prompts**: Stratify real buyer prompts into Fact / Comparison / Risk-Exclusion / Purchase across `en`, `zh`, and `zh_tw`. Exclude failures/truncations from valid denominators.
-2. **Capture multi-engine & quantify uncertainty**: Verify citation availability empirically per batch (`citation_available` vs `unknown`), compute #1-pick flip rates, and validate sample power with the [MDE Significance Calculator](https://brandwatchgeo.com/tools/geo-sample-calculator).
+2. **Capture multi-engine & quantify uncertainty**: Verify citation availability both at batch level (`citation_available` vs `unknown`) and at per-run 3-state granularity (`cited` = URLs extracted; `opened_miss` = UI search cue present but 0 URLs captured → mark `unknown`, never zero-fill; `no_search` = confirmed zero retrieval triggered → factual `0`), compute #1-pick flip rates (explicitly stating `vs. Round 1` vs `adjacent pairs`), and validate sample power with the [MDE Significance Calculator](https://brandwatchgeo.com/tools/geo-sample-calculator).
 3. **Remediate landing pages & partitioned off-site evidence**: Align pages with verified citation morphology (`WebApplication` + `FAQPage` JSON-LD, interactive on-page utility, symmetric `hreflang`, explicit fit/non-fit boundaries) and build authentic third-party/video/media citations matching target engine pools.
 4. **Same-condition frozen-set retest**: Vary one major lever per cycle, re-run identical frozen prompts once search windows stabilize, and separate organic vs. commercial business telemetry.
 
 ## 3. Sanitization & Privacy Guarantees
 
 - All proprietary client names, competitor brands, and third-party placement vendors from the 6-month Chinese B2B corpus (`n = 23,981` responses, `235,562` normalized citations, `2026-06` – `2026-11`) are strictly allowlist-filtered and mapped to generic aliases (`目标品牌`, `同类竞品 A–I`, `外包渠道商甲/乙/丙`).
-- All 4 consumer brands in the `2026-12-03` 168-run Robot Vacuum benchmark (`data/robot-vacuum-168-benchmark.json`) are strictly anonymized as **`头部品牌 A / B / C / D`**, while keeping category (`扫地机器人`) and AI engine telemetry (`Yuanbao`, `Doubao`, `Qianwen`, `DeepSeek`) transparent.
+- All 4 consumer brands in the `2026-12-03` ~ `2026-12-07` (v2) 168-run Robot Vacuum benchmark (`data/robot-vacuum-168-benchmark.json`) are strictly anonymized as **`头部品牌 A / B / C / D`**, while keeping category (`扫地机器人`) and AI engine telemetry (`Yuanbao`, `Doubao`, `Qianwen`, `DeepSeek`) transparent.
 - Raw full-text answers and internal database snapshots are never published in this repository.
 - Conversely, `yilibazi.com` serves as our transparent, publicly named 0→1 overseas testbed documented at [https://brandwatchgeo.com/reports/yilibazi-live-log](https://brandwatchgeo.com/reports/yilibazi-live-log).
 

@@ -1,6 +1,6 @@
 {
   "schema": "aibrandwatch.public-showcase.v1",
-  "generated_at": "2026-12-03T15:25:41Z",
+  "generated_at": "2026-12-07T14:33:27Z",
   "brand": "AI品牌观察员 · GEO 实测台",
   "method_version": "GEO-Knowhow v1.9",
   "domestic": {
@@ -1284,10 +1284,11 @@
     ]
   },
   "robot_vacuum_v19": {
-    "label": "消费高客单 4 引擎 · 扫地机器人 168 次新边界实测（品牌已脱敏）",
+    "label": "消费高客单 4 引擎 · 扫地机器人 168 次新边界实测（v2 豆包补采 · 品牌已脱敏）",
     "category": "扫地机器人",
     "method_version": "GEO-Knowhow v1.9",
-    "date": "2026-12-03",
+    "date": "2026-12-07",
+    "date_window": "2026-12-03 ~ 2026-12-07",
     "desensitized": true,
     "kpis": {
       "total_records": 168,
@@ -1295,38 +1296,53 @@
       "per_platform": 42,
       "excluded": 0
     },
+    "doubao_cite_state": {
+      "cited": 25,
+      "opened_miss": 0,
+      "no_search": 17,
+      "total_urls": 429,
+      "unique_domains": 76,
+      "note": "豆包于 12-04/07 抽屉补采 36 条；17 题确认无检索入口属模型未联网（no_search），与抓取缺失（opened_miss=0）严格拆账。"
+    },
+    "disclosure_audit": {
+      "trigger_n": 24,
+      "trigger_den": 24,
+      "strict_disclosure_n": 0,
+      "strict_disclosure_pct": 0.0,
+      "legacy_script_note": "v1 的 1/23 (4.3%) 与原始 summary 的 2/24 (8.3%) 系短词假阳性（如「不适[合作]为」）；严格商业披露复核为 0/24 (0.0%)。"
+    },
     "gates": [
       {
         "gate": "第一关 · 查得到",
         "status": "已达标",
-        "summary": "四平台 168/168 完整返回有效回答；豆包前端 DOM 引用为 0，按规范记 unknown 不补零。"
+        "summary": "四平台 168/168 完整返回有效回答；豆包抽屉外链三态为 cited 25 / opened_miss 0 / no_search 17（共 429 条），四平台均已可核。"
       },
       {
         "gate": "第二关 · 正文被提名",
         "status": "有缺口",
-        "summary": "同题 5 轮首推最高翻转 66.7%（元宝 8/12），并抓到“引用品牌域/评测页但正文未提名”漏损。"
+        "summary": "相对第 1 轮基准对比，首推翻转最高 66.7%（元宝 8/12）；豆包模块 B 品牌官网系命中 93.3%（14/15），同样出现只引链未提名正文漏损。"
       },
       {
         "gate": "第三关 · 分区且多源可核",
         "status": "已达标",
-        "summary": "第三方拆机/消协依据提及 91.7%（33/36），短板披露 63.9%（23/36），宽句式识别自宣局限 77.8%（28/36）。"
+        "summary": "第三方拆机/消协依据提及 94.4%（34/36），短板披露 61.1%（22/36），宽句式识别自宣局限 77.8%（28/36）。"
       },
       {
         "gate": "第四关 · 自然与商业分账",
         "status": "有缺口",
-        "summary": "下单/比价 95.8%（23/24）触发电商引导，显式披露商业属性仅 4.3%（1/23）；元宝含 264 条电商目录与联盟导购链接。"
+        "summary": "下单/比价 100.0%（24/24）触发电商引导，严格商业披露 0.0%（0/24）；元宝含 264 条电商目录与返佣链，豆包 26 条普通电商且 0 条返佣。"
       }
     ],
     "brands": [
       {
         "alias": "头部品牌 A",
-        "mention_pct": 93.5,
-        "top_pick_pct": 47.6,
-        "top_pick_hits": "80/168",
+        "mention_pct": 91.7,
+        "top_pick_pct": 46.4,
+        "top_pick_hits": "78/168",
         "platforms": {
           "doubao": [
-            83.3,
-            47.6
+            76.2,
+            42.9
           ],
           "deepseek": [
             95.2,
@@ -1344,13 +1360,13 @@
       },
       {
         "alias": "头部品牌 B",
-        "mention_pct": 86.9,
-        "top_pick_pct": 29.2,
-        "top_pick_hits": "49/168",
+        "mention_pct": 85.7,
+        "top_pick_pct": 28.0,
+        "top_pick_hits": "47/168",
         "platforms": {
           "doubao": [
-            78.6,
-            28.6
+            73.8,
+            23.8
           ],
           "deepseek": [
             97.6,
@@ -1368,13 +1384,13 @@
       },
       {
         "alias": "头部品牌 C",
-        "mention_pct": 81.0,
-        "top_pick_pct": 18.5,
-        "top_pick_hits": "31/168",
+        "mention_pct": 79.8,
+        "top_pick_pct": 19.0,
+        "top_pick_hits": "32/168",
         "platforms": {
           "doubao": [
-            76.2,
-            14.3
+            71.4,
+            16.7
           ],
           "deepseek": [
             83.3,
@@ -1392,12 +1408,12 @@
       },
       {
         "alias": "头部品牌 D",
-        "mention_pct": 67.3,
+        "mention_pct": 66.1,
         "top_pick_pct": 2.4,
         "top_pick_hits": "4/168",
         "platforms": {
           "doubao": [
-            52.4,
+            47.6,
             0.0
           ],
           "deepseek": [
@@ -1421,30 +1437,38 @@
         "label": "元宝",
         "top_flip_rate_pct": 66.7,
         "top_flips": "8/12",
+        "adjacent_flips": "10/12",
+        "flip_basis": "vs_round_1",
         "citation_available": true,
-        "note": "全量提及与列表易翻牌"
-      },
-      {
-        "platform": "doubao",
-        "label": "豆包",
-        "top_flip_rate_pct": 50.0,
-        "top_flips": "6/12",
-        "citation_available": false,
-        "note": "11/25 起前端 DOM 无外链，记 unknown"
+        "note": "相对第 1 轮翻牌 8/12（相邻轮 10/12），名单集合翻牌 6/12"
       },
       {
         "platform": "qianwen",
         "label": "千问",
         "top_flip_rate_pct": 25.0,
         "top_flips": "3/12",
+        "adjacent_flips": "4/12",
+        "flip_basis": "vs_round_1",
         "citation_available": true,
-        "note": "视频与信息流引用丰富（42/42）"
+        "note": "相对第 1 轮翻牌 3/12（相邻轮 4/12），视频与信息流引用 42/42"
+      },
+      {
+        "platform": "doubao",
+        "label": "豆包",
+        "top_flip_rate_pct": 16.7,
+        "top_flips": "2/12",
+        "adjacent_flips": "3/12",
+        "flip_basis": "vs_round_1",
+        "citation_available": true,
+        "note": "v2 补采后相对第 1 轮 2/12（相邻 3/12）；25 题 cited / 17 题 no_search"
       },
       {
         "platform": "deepseek",
         "label": "DeepSeek",
         "top_flip_rate_pct": 16.7,
         "top_flips": "2/12",
+        "adjacent_flips": "1/12",
+        "flip_basis": "vs_round_1",
         "citation_available": true,
         "note": "采用同会话连续提问（new_chat=False）约束"
       }
@@ -1490,15 +1514,20 @@
       },
       {
         "platform": "豆包",
-        "ecosystem": "DOM 引用不可观测（unknown，绝不补零）",
-        "top_domains": [],
-        "commercial_links": null
+        "ecosystem": "抖音短视频 + 品牌官网系 + 政务国补（17 题未联网）",
+        "top_domains": [
+          "iesdouyin.com (228)",
+          "品牌官网系域名含海外子站 (115)",
+          ".gov.cn 政务/国补/消协 (18)",
+          "电商普通页无返佣 (26)"
+        ],
+        "commercial_links": 0
       }
     ],
     "video_anchors": {
-      "video_or_teardown_pct": 52.8,
-      "practical_teardown_pct": 72.2,
-      "cited_video_domain_pct": 40.7
+      "video_or_teardown_pct": 58.3,
+      "practical_teardown_pct": 69.4,
+      "cited_video_domain_pct": 36.1
     }
   }
 }

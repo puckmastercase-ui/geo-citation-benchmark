@@ -42,11 +42,11 @@ Instead of placeholder scores or synthetic examples, this repository publishes s
 
 ### D. 168-Run Robot Vacuum Stability & v1.9 Four-Gate Benchmark (`data/robot-vacuum-168-benchmark.json`)
 
-- **First complete `GEO-Knowhow v1.9` audit (`n = 168`, 42 structured prompts × 4 China engines on `2026-12-03`, Brands A–D anonymized)**:
-  - **Gate 1 (Discoverable) = `Passed`**: `168/168` valid answers (`Doubao` stopped rendering DOM citation links after `2026-11-25`, marked `unknown` rather than `0`).
-  - **Gate 2 (Nominated in Prose) = `Gap`**: #1-pick flips across 5 identical repeats hit **66.7%** (`Yuanbao`, 8/12), **50.0%** (`Doubao`, 6/12), **25.0%** (`Qianwen`, 3/12), and **16.7%** (`DeepSeek`, same-session `new_chat=False`). Brand D gets mentioned in **67.3%** of answers yet wins #1 only **2.4%** (`0.0%` in Doubao & DeepSeek), and multiple runs show *citation URL present without body nomination*.
-  - **Gate 3 (Partitioned & Multi-Source Verifiable) = `Passed`**: **91.7%** (`33/36`) cite independent teardown / consumer-association evidence and **63.9%** disclose non-fit limitations.
-  - **Gate 4 (Organic vs. Commercial Split) = `Gap`**: Purchase/comparison prompts trigger e-commerce/affiliate funnels in **95.8%** (`23/24`) of answers yet disclose commercial nature in only **4.3%** (`1/23`).
+- **First complete `GEO-Knowhow v1.9` audit (`n = 168`, 42 structured prompts × 4 China engines; v2 updated `2026-12-03` ~ `2026-12-07` with Doubao drawer citations, Brands A–D anonymized)**:
+  - **Gate 1 (Discoverable) = `Passed`**: `168/168` valid answers across all 4 engines. Using per-run **3-state observability** (`cited / opened_miss / no_search`), `Doubao` yielded **`429` drawer URLs across `25 cited` runs (`0 opened_miss`, `17 no_search`)** — never conflating missing web retrieval with scraper failures or zero-filling blind spots.
+  - **Gate 2 (Nominated in Prose) = `Gap`**: #1-pick flips vs. Round 1 across 5 identical repeats hit **66.7%** (`Yuanbao`, 8/12; adjacent `10/12`), **25.0%** (`Qianwen`, 3/12; adjacent `4/12`), **16.7%** (`Doubao`, 2/12; adjacent `3/12`), and **16.7%** (`DeepSeek`, 2/12 same-session `new_chat=False`). Brand D gets mentioned in **66.1%** (`111/168`) of answers yet wins #1 only **2.4%** (`4/168`, `0.0%` on Doubao & DeepSeek), and both `Yuanbao` and `Doubao` (`93.3%` official brand ecosystem citation hit in Module B) show *citation URL present without balanced body nomination*.
+  - **Gate 3 (Partitioned & Multi-Source Verifiable) = `Passed`**: **94.4%** (`34/36`) cite independent teardown / consumer-association evidence and **61.1%** (`22/36`) disclose non-fit limitations (`77.8%` under broad self-claim caution detection).
+  - **Gate 4 (Organic vs. Commercial Split) = `Gap`**: Purchase/comparison prompts trigger e-commerce/channel funnels in **100.0%** (`24/24`) of answers with **0.0%** (`0/24`) strict explicit ad/commission disclosure (after correcting a v1 substring false positive on `"合作"`). `Yuanbao` packs `264` commerce-directory/affiliate URLs, whereas `Doubao` pulls short video (`53.1%`), official brand domains incl. overseas subdomains (`26.8%`), `.gov.cn` subsidy/consumer pages (`4.2%`), and `0` affiliate links.
 
 ---
 
