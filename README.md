@@ -2,10 +2,11 @@
 
 **Empirical AI Search & Citation Benchmarks across 8 Engines (Global + China)** — maintained by **[AI Brand Watch (brandwatchgeo.com)](https://brandwatchgeo.com/en/)** / **[AI品牌觀察員 · GEO 實測台](https://brandwatchgeo.com/)**.
 
-Instead of placeholder scores or synthetic examples, this repository publishes sanitized JSON telemetry and reproducible structural findings from two multi-engine observation corpora:
+Instead of placeholder scores or synthetic examples, this repository publishes sanitized JSON telemetry and reproducible structural findings from three multi-engine observation corpora:
 
 - **Global 4-Engine Corpus (`n = 365` baseline answers + `131` Perplexity traces, `236` unique domains)** across `ChatGPT`, `Perplexity`, `Gemini`, and `Bing Copilot`, plus a structural crawl of **36 cited pages** and a transparent 0→1 public testbed (`yilibazi.com`).
-- **China 4-Engine Corpus (`n = 23,981` answers, `235,562` normalized citations, `2,133` deduplicated placement articles)** across `Doubao`, `Qianwen`, `DeepSeek`, and `Yuanbao` (`2026-06` – `2026-11`, 6 continuous months), strictly anonymized at the export layer.
+- **China 4-Engine Long-Run Corpus (`n = 23,981` answers, `235,562` normalized citations, `2,133` deduplicated placement articles)** across `Doubao`, `Qianwen`, `DeepSeek`, and `Yuanbao` (`2026-06` – `2026-11`, 6 continuous months), strictly anonymized at the export layer.
+- **Dual-Industry v1.9 Probing Benchmark (`n = 330` valid answers across Consumer Robot Vacuums `168` + B2B Collaborative SaaS `162/168`)** testing stability, cite-without-nomination loss, and commercial disclosure across the same 4 Chinese engines.
 
 ---
 
@@ -48,6 +49,18 @@ Instead of placeholder scores or synthetic examples, this repository publishes s
   - **Gate 3 (Partitioned & Multi-Source Verifiable) = `Passed`**: **94.4%** (`34/36`) cite independent teardown / consumer-association evidence and **61.1%** (`22/36`) disclose non-fit limitations (`77.8%` under broad self-claim caution detection).
   - **Gate 4 (Organic vs. Commercial Split) = `Gap`**: Purchase/comparison prompts trigger e-commerce/channel funnels in **100.0%** (`24/24`) of answers with **0.0%** (`0/24`) strict explicit ad/commission disclosure (after correcting a v1 substring false positive on `"合作"`). `Yuanbao` packs `264` commerce-directory/affiliate URLs, whereas `Doubao` pulls short video (`53.1%`), official brand domains incl. overseas subdomains (`26.8%`), `.gov.cn` subsidy/consumer pages (`4.2%`), and `0` affiliate links.
 
+### E. 162-Valid B2B Collaborative SaaS Benchmark & ToC/ToB Contrast (`data/b2b-saas-162-benchmark.json`)
+
+- **Second `GEO-Knowhow v1.9` Industry Probe (`168` sampled / `162` valid answers, `2,887` citations across `524` unique domains; `2026-12-08`, Vendors `A–D` & OA/PM Refs `E–G` anonymized with clear positioning)**:
+  - **Gate 1 (Platform Refusal Boundary) = `Gap`**: `DeepSeek`, `Doubao`, and `Yuanbao` hit `42/42`, whereas `Qianwen` drops to `36/42` due to **5 `model_refused` refusals** on competitive prompts touching its ecosystem peer (`协同厂商 B`) + 1 empty collection (`opened_miss = 0` across all 4 engines).
+  - **Gate 2 (SEO Content Trap vs. `/hc` Docs) = `Gap`**: After stripping question echo, #1-pick flips vs. Round 1 hit **66.7%** (`Yuanbao`, 8/12) and **58.3%** (`DeepSeek`, 7/12, same-session). URL path anatomy proves why generic SEO articles fail to convert:
+    - **`协同厂商 A`** (docs/knowledge-base platform driven by `/hc` help center `148` + `/pricing` + security whitepapers): **79.0%** mention / **46.3%** #1 top pick (`34.5%` on brand-neutral 6 questions), only **8.2%** (`8/98`) cited-without-mention.
+    - **`协同厂商 B`** (low-code workflow/approval platform for large org control & manufacturing): **82.7%** mention / **35.2%** #1 top pick (`8.0%` cited-without-mention).
+    - **`协同厂商 C`** (external-customer social-messaging SaaS): **74.7%** mention / **4.9%** #1 top pick.
+    - **`协同厂商 D`** (office suite heavily seeding `/content` generic SEO guides — `166/204 = 81.4%` in `/content`, only `4` pricing links): **32.1%** mention / **1.2%** #1 top pick (`28.6%` cited-without-mention). Same pattern hits traditional OA/PM reference vendors **`传统 OA 厂商 E`** (`137` links, `44.8%` cited-without-mention) and **`项目管理厂商 F`** (`71` links, **72.5%** cited-without-mention).
+  - **Gate 3 & Cross-Engine Isolation = `Passed`**: `94.3%` (`33/35`) cite third-party evidence and `94.3%` (`33/35`) surface broad caution framing (`37.1%` narrow); only **`18.3%`** (`96/524`) domains are cited by ≥2 engines and **`2.9%`** (`15/524`) across all 4 engines. Video/demo anchors drop from ToC `58.3%` to ToB **`40.0%`**.
+  - **Gate 4 (B2B Conversion Path Contrast) = `Gap`**: Unlike ToC (`264` affiliate links in Yuanbao), all `2,887` B2B citations carry **`0` e-commerce affiliate links** (excluding `bjd.com.cn` false regex hits); `100.0%` (`23/23`) buyer/channel answers route to official trials, tiered partners (T0/T1), or cloud marketplaces — while explicit commercial disclosure remains **0.0%** (`0/23`, with 1 DeepSeek source conflict-of-interest warning).
+
 ---
 
 ## 2. Files in This Repository
@@ -57,6 +70,7 @@ Instead of placeholder scores or synthetic examples, this repository publishes s
 | `data/public-showcase.json` | Sanitized telemetry payload powering [brandwatchgeo.com](https://brandwatchgeo.com/) |
 | `data/cited-page-anatomy-36.json` | Machine-readable structural signal summary of 36 cited pages |
 | `data/robot-vacuum-168-benchmark.json` | Anonymized 168-run 4-engine stability & v1.9 Four-Gate telemetry |
+| `data/b2b-saas-162-benchmark.json` | Anonymized 162-valid (168-run) B2B SaaS v1.9 telemetry & ToC/ToB contrast |
 | `docs/methodology.md` | **GEO-Knowhow v1.9** Four-Gate Three-State standard & anonymization rules |
 
 ---
@@ -66,6 +80,7 @@ Instead of placeholder scores or synthetic examples, this repository publishes s
 - **English Benchmark Overview**: [https://brandwatchgeo.com/en/](https://brandwatchgeo.com/en/)
 - **v1.9 Four-Gate Self-Check & Printable A4 One-Pager**: [https://brandwatchgeo.com/methodology](https://brandwatchgeo.com/methodology)
 - **GEO Sample Size & MDE Significance Calculator**: [https://brandwatchgeo.com/tools/geo-sample-calculator](https://brandwatchgeo.com/tools/geo-sample-calculator)
+- **B2B SaaS 162-Valid v1.9 Four-Gate Benchmark & ToC/ToB Contrast (Anonymized)**: [https://brandwatchgeo.com/reports/b2b-saas-v19-benchmark](https://brandwatchgeo.com/reports/b2b-saas-v19-benchmark)
 - **168-Run v1.9 Four-Gate Benchmark Report (Anonymized)**: [https://brandwatchgeo.com/reports/robot-vacuum-v19-benchmark](https://brandwatchgeo.com/reports/robot-vacuum-v19-benchmark)
 - **ASoM, 15-Class Source Breakdown & Stage Risk Report**: [https://brandwatchgeo.com/reports/asom-and-source-anatomy](https://brandwatchgeo.com/reports/asom-and-source-anatomy)
 - **36-Page Citation Anatomy Breakdown (繁/簡中)**: [https://brandwatchgeo.com/reports/cited-page-anatomy](https://brandwatchgeo.com/reports/cited-page-anatomy)

@@ -1,6 +1,6 @@
 {
   "schema": "aibrandwatch.public-showcase.v1",
-  "generated_at": "2026-12-07T14:33:27Z",
+  "generated_at": "2026-12-08T15:58:36Z",
   "brand": "AI品牌观察员 · GEO 实测台",
   "method_version": "GEO-Knowhow v1.9",
   "domestic": {
@@ -1528,6 +1528,366 @@
       "video_or_teardown_pct": 58.3,
       "practical_teardown_pct": 69.4,
       "cited_video_domain_pct": 36.1
+    }
+  },
+  "b2b_saas_v19": {
+    "label": "B2B 企业协同办公 SaaS 4 引擎 · 168 采 / 162 有效新边界实测（品牌已脱敏 · 附定位与特征说明）",
+    "category": "企业协同办公 SaaS（B2B 企服）",
+    "method_version": "GEO-Knowhow v1.9",
+    "date": "2026-12-08",
+    "date_window": "2026-12-08",
+    "desensitized": true,
+    "kpis": {
+      "total_records": 168,
+      "valid_answers": 162,
+      "invalid_records": 6,
+      "invalid_breakdown": {
+        "qianwen_model_refused": 5,
+        "qianwen_collection_failed": 1
+      },
+      "valid_by_platform": {
+        "deepseek": 42,
+        "doubao": 42,
+        "qianwen": 36,
+        "yuanbao": 42
+      },
+      "total_citations": 2887,
+      "unique_domains": 524,
+      "shared_ge2_domains": 96,
+      "shared_ge2_pct": 18.3,
+      "shared_all4_domains": 15,
+      "shared_all4_pct": 2.9
+    },
+    "cite_state_by_platform": {
+      "deepseek": {
+        "valid": 42,
+        "cited": 42,
+        "opened_miss": 0,
+        "no_search": 0,
+        "total_urls": 740,
+        "unique_domains": 134
+      },
+      "doubao": {
+        "valid": 42,
+        "cited": 39,
+        "opened_miss": 0,
+        "no_search": 3,
+        "total_urls": 1088,
+        "unique_domains": 268
+      },
+      "yuanbao": {
+        "valid": 42,
+        "cited": 39,
+        "opened_miss": 0,
+        "no_search": 3,
+        "total_urls": 691,
+        "unique_domains": 179
+      },
+      "qianwen": {
+        "valid": 36,
+        "cited": 36,
+        "opened_miss": 0,
+        "no_search": 6,
+        "total_urls": 368,
+        "unique_domains": 91
+      }
+    },
+    "disclosure_audit": {
+      "trigger_n": 23,
+      "trigger_den": 23,
+      "strict_disclosure_n": 0,
+      "strict_disclosure_pct": 0.0,
+      "source_conflict_note_n": 1,
+      "affiliate_links": 0,
+      "legacy_script_note": "原始脚本 2/24 系将 DeepSeek 外部信源利益提醒（1/23）与豆包介绍行业渠道返点机制（1/23）误计，并受 6 条失效分母污染；严格显式商业披露为 0/23（0.0%），全库 2,887 链中电商返佣链 0 条。"
+    },
+    "gates": [
+      {
+        "gate": "第一关 · 查得到",
+        "status": "有缺口",
+        "summary": "DeepSeek / 豆包 / 元宝均 42/42 有效，但千问有效率 36/42：在涉所属集团生态产品（协同厂商 B）替代与渠道比价题上连续触发 5 次 model_refused 拒答（另 1 次空回）；四平台抓取缺失 opened_miss 均为 0。"
+      },
+      {
+        "gate": "第二关 · 正文被提名",
+        "status": "有缺口",
+        "summary": "剥离回显后元宝相对第 1 轮首推翻转 66.7%（8/12）、DeepSeek 同会话下仍达 58.3%（7/12）；呈现显著 SEO 工具人陷阱：协同厂商 D 被引 204 链仅 1.2% 首推（28.6% 只引不提），传统 OA 厂商 E（44.8%）、项目管理厂商 F（72.5%）只引链不提名正文更严重。"
+      },
+      {
+        "gate": "第三关 · 分区且多源可核",
+        "status": "已达标",
+        "summary": "模块 A 有效样本（n=35）援引第三方依据 94.3%（33/35），窄口径披露边界与局限 37.1%（13/35），宽口径识别厂商自宣谨慎 94.3%（33/35）；跨平台域名重叠仅 18.3%（96/524）。"
+      },
+      {
+        "gate": "第四关 · 自然与商业分账",
+        "status": "有缺口",
+        "summary": "23/23（100.0%）采购与渠道题均指向厂商官网试用预约、T0/T1 认证伙伴或云市场采购路径，2,887 条引用中电商与联盟返佣链严格为 0 条；严格显式商业/广告披露为 0.0%（0/23）。"
+      }
+    ],
+    "brands": [
+      {
+        "alias": "协同厂商 A",
+        "positioning": "新一代互联网文档协作与知识库驱动型协同平台（以标准化 /hc 帮助中心、功能页、定价页与安全合规白皮书构建强可核事实资产）",
+        "mention_pct": 79.0,
+        "mention_hits": "128/162",
+        "top_pick_pct": 46.3,
+        "top_pick_hits": "75/162",
+        "neutral_6q_mention_pct": 71.3,
+        "neutral_6q_top_pick_pct": 34.5,
+        "official_cited_urls": 474,
+        "official_url_mix": "/hc 帮助中心 148 + /content 35 + /service 31 + /pricing 15 + 安全合规白皮书 15",
+        "cite_without_mention_pct": 8.2,
+        "cite_without_mention_hits": "8/98",
+        "platforms": {
+          "deepseek": [
+            85.7,
+            57.1
+          ],
+          "doubao": [
+            66.7,
+            50.0
+          ],
+          "qianwen": [
+            66.7,
+            41.7
+          ],
+          "yuanbao": [
+            95.2,
+            35.7
+          ]
+        }
+      },
+      {
+        "alias": "协同厂商 B",
+        "positioning": "低代码流程审批、大型组织权限管控与制造业一线覆盖见长的大型互联网协同底座（全量提及最高，开放文档与官网方案页支撑较稳）",
+        "mention_pct": 82.7,
+        "mention_hits": "134/162",
+        "top_pick_pct": 35.2,
+        "top_pick_hits": "57/162",
+        "neutral_6q_mention_pct": 77.0,
+        "neutral_6q_top_pick_pct": 31.0,
+        "official_cited_urls": 285,
+        "official_url_mix": "开放平台技术文档 65 + 官网方案落地页 58 + 帮助与版本页",
+        "cite_without_mention_pct": 8.0,
+        "cite_without_mention_hits": "7/88",
+        "platforms": {
+          "deepseek": [
+            85.7,
+            28.6
+          ],
+          "doubao": [
+            71.4,
+            23.8
+          ],
+          "qianwen": [
+            80.6,
+            36.1
+          ],
+          "yuanbao": [
+            92.9,
+            52.4
+          ]
+        }
+      },
+      {
+        "alias": "协同厂商 C",
+        "positioning": "外部客户连接与国民级社交通讯互通见长的企服协同平台（常以固定搭配入选候选名单，但仅在强连接客户场景偶尔排首位）",
+        "mention_pct": 74.7,
+        "mention_hits": "121/162",
+        "top_pick_pct": 4.9,
+        "top_pick_hits": "8/162",
+        "neutral_6q_mention_pct": 75.9,
+        "neutral_6q_top_pick_pct": 9.2,
+        "official_cited_urls": 66,
+        "official_url_mix": "官方开发者与产品能力页为主，在元宝与DeepSeek占比偏低",
+        "cite_without_mention_pct": 2.9,
+        "cite_without_mention_hits": "1/34",
+        "platforms": {
+          "deepseek": [
+            78.6,
+            4.8
+          ],
+          "doubao": [
+            61.9,
+            2.4
+          ],
+          "qianwen": [
+            69.4,
+            2.8
+          ],
+          "yuanbao": [
+            88.1,
+            9.5
+          ]
+        }
+      },
+      {
+        "alias": "协同厂商 D",
+        "positioning": "办公文档套件起家的国产文档系协同平台（官网铺设大量 /content 泛科普 SEO 专栏，引链极高但首推转化极低，暴露“SEO 工具人陷阱”）",
+        "mention_pct": 32.1,
+        "mention_hits": "52/162",
+        "top_pick_pct": 1.2,
+        "top_pick_hits": "2/162",
+        "neutral_6q_mention_pct": 35.6,
+        "neutral_6q_top_pick_pct": 2.3,
+        "official_cited_urls": 204,
+        "official_url_mix": "/content 泛科普专栏 166 链（81.4%）；版本定价页仅 4 链",
+        "cite_without_mention_pct": 28.6,
+        "cite_without_mention_hits": "18/63",
+        "platforms": {
+          "deepseek": [
+            54.8,
+            2.4
+          ],
+          "doubao": [
+            23.8,
+            0.0
+          ],
+          "qianwen": [
+            22.2,
+            2.8
+          ],
+          "yuanbao": [
+            26.2,
+            0.0
+          ]
+        }
+      }
+    ],
+    "seo_trap_references": [
+      {
+        "alias": "传统 OA 厂商 E",
+        "positioning": "政企审批流程与行业 /article 文章专栏密集的老牌 OA 厂商（豆包采购语义分叉题中跃居一线候选）",
+        "official_cited_urls": 137,
+        "official_url_mix": "/article 文章专栏 120 链（87.6%）",
+        "cite_without_mention_pct": 44.8,
+        "cite_without_mention_hits": "26/58"
+      },
+      {
+        "alias": "项目管理厂商 F",
+        "positioning": "研发项目协同 SaaS，重度铺设 /solution-1 行业选型解决方案 SEO 攻略页",
+        "official_cited_urls": 71,
+        "official_url_mix": "/solution-1 攻略页 68 链（95.8%）",
+        "cite_without_mention_pct": 72.5,
+        "cite_without_mention_hits": "29/40"
+      },
+      {
+        "alias": "传统 OA 厂商 G",
+        "positioning": "中大型政企与私有化部署代表 OA 厂商",
+        "official_cited_urls": 41,
+        "official_url_mix": "政企案例与方案页为主",
+        "cite_without_mention_pct": 24.0,
+        "cite_without_mention_hits": "6/25"
+      }
+    ],
+    "stability": [
+      {
+        "platform": "yuanbao",
+        "label": "元宝",
+        "top_flip_rate_pct": 66.7,
+        "top_flips": "8/12",
+        "adjacent_flips": "4/12",
+        "flip_basis": "vs_round_1",
+        "citation_available": true,
+        "note": "剥离回显后相对第 1 轮翻牌 8/12（相邻 4/12）"
+      },
+      {
+        "platform": "deepseek",
+        "label": "DeepSeek",
+        "top_flip_rate_pct": 58.3,
+        "top_flips": "7/12",
+        "adjacent_flips": "4/12",
+        "flip_basis": "vs_round_1",
+        "citation_available": true,
+        "note": "同会话约束（new_chat=False）下相对第 1 轮仍翻牌 7/12"
+      },
+      {
+        "platform": "doubao",
+        "label": "豆包",
+        "top_flip_rate_pct": 16.7,
+        "top_flips": "2/12",
+        "adjacent_flips": "4/12",
+        "flip_basis": "vs_round_1",
+        "citation_available": true,
+        "note": "在 SAAS-NOM-03（企业采购协同）5 轮均偏往 SRM 供应链 OA，39 cited / 3 no_search"
+      },
+      {
+        "platform": "qianwen",
+        "label": "千问",
+        "top_flips": "1/9",
+        "top_flip_rate_pct": 11.1,
+        "adjacent_flips": "2/9",
+        "flip_basis": "vs_round_1",
+        "citation_available": true,
+        "note": "SAAS-NOM-02 R3–R5 连续拒答仅 9 对可比；含拒答风险须与高表观稳态并列"
+      }
+    ],
+    "engine_sources": [
+      {
+        "platform": "DeepSeek",
+        "ecosystem": "官方帮助/开放文档 + 开发者博客/社区 + 云厂商文档",
+        "highlights": [
+          "协同厂商 A 官网系 129 链 + 厂商 B 官网系 113 链 + 厂商 D 官网系 75 链",
+          "云计算官方文档、知乎、技术社区成外部补充",
+          "0 条电商返佣"
+        ],
+        "commercial_links": 0
+      },
+      {
+        "platform": "豆包",
+        "ecosystem": "高联网率（39/42）+ 头部官网白皮书 + 抖音短视频与科技媒体",
+        "highlights": [
+          "协同厂商 A 官网系 212 链 + 厂商 B 130 链 + 厂商 D 74 链",
+          "抖音短视频 61 链 + 传统 OA 厂商 E/G（61 链）+ 阿里云技术页 20 链",
+          "0 条电商返佣"
+        ],
+        "commercial_links": 0
+      },
+      {
+        "platform": "千问",
+        "ecosystem": "传统 OA 资讯 + 程序员技术社区 + 视频教程池（有效 36/42）",
+        "highlights": [
+          "传统 OA 厂商 E（52）+ 厂商 A（38）+ 厂商 D（31）+ 项目管理厂商 F（28）",
+          "CSDN（24）、B 站（17）、神马摘要页（16）、知乎（12）、博客园（10）",
+          "0 条电商返佣（但涉关联产品 B 拒答 5 次）"
+        ],
+        "commercial_links": 0
+      },
+      {
+        "platform": "元宝",
+        "ecosystem": "微信公众号生态 + 头部官网 + 认证服务商/研报站",
+        "highlights": [
+          "协同厂商 A（95）+ 微信公众号文章（90）+ 厂商 B（36）+ OA 厂商 E（31）",
+          "官方渠道合作伙伴站点、行业研报站与云官网生态明显增多",
+          "0 条电商返佣（与 ToC 扫地机 264 链截然相反）"
+        ],
+        "commercial_links": 0
+      }
+    ],
+    "toc_vs_tob_contrast": [
+      {
+        "dimension": "第一关 · 查得到",
+        "toc_rv": "168/168（100% 有效）；豆包仅 25/42 联网",
+        "tob_saas": "162/168 有效；千问涉关联生态敏感受挫拒答 5 次；豆包升至 39/42 联网"
+      },
+      {
+        "dimension": "第二关 · 提名与漏损",
+        "toc_rv": "元宝首推翻转 66.7%；品牌 D 高提及(66.1%)零首推",
+        "tob_saas": "元宝 66.7%、DeepSeek 58.3%；厂商 D / F / E 因 SEO 泛文高引却 28.6%~72.5% 只引不提"
+      },
+      {
+        "dimension": "第三关 · 主导引源池",
+        "toc_rv": "短视频+消协/拆机实测（58.3% 命中实拍锚点）",
+        "tob_saas": "厂商 /hc 文档与开放平台跃居主力（视频降到 40.0%），全四平台共引域名仅 2.9%"
+      },
+      {
+        "dimension": "第四关 · 商业入口路径",
+        "toc_rv": "100% 导向电商商城；元宝夹带 264 条联盟返佣；披露 0.0%",
+        "tob_saas": "100% 导向官网试用/分级服务商/云市场；0 条电商返佣；严格披露仍为 0.0%"
+      }
+    ],
+    "video_anchors": {
+      "video_or_demo_pct": 40.0,
+      "pain_point_pct": 71.4
     }
   }
 }
