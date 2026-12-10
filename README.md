@@ -1,6 +1,6 @@
 # GEO Citation Benchmark (`geo-citation-benchmark`)
 
-**Empirical AI Search & Citation Benchmarks across 8 Engines (Global + China)** — maintained by **[AI Brand Watch (brandwatchgeo.com)](https://brandwatchgeo.com/en/)** / **[AI品牌觀察員 · GEO 實測台](https://brandwatchgeo.com/)**.
+**Empirical AI Search & Citation Benchmarks across 8 Engines (Global + China)** — maintained by **[AI Brand Watch (brandwatchgeo.com)](https://brandwatchgeo.com/en)** / **[AI品牌觀察員 · GEO 實測台](https://brandwatchgeo.com/)**.
 
 Instead of placeholder scores or synthetic examples, this repository publishes sanitized JSON telemetry and reproducible structural findings from three multi-engine observation corpora:
 
@@ -77,14 +77,29 @@ Instead of placeholder scores or synthetic examples, this repository publishes s
 
 ## 3. Interactive Tools & Full Reports
 
-- **English Benchmark Overview**: [https://brandwatchgeo.com/en/](https://brandwatchgeo.com/en/)
+- **Monthly Benchmark Archive (All Reports)**: [https://brandwatchgeo.com/reports](https://brandwatchgeo.com/reports)
+- **English Benchmark Overview**: [https://brandwatchgeo.com/en](https://brandwatchgeo.com/en)
 - **v1.9 Four-Gate Self-Check & Printable A4 One-Pager**: [https://brandwatchgeo.com/methodology](https://brandwatchgeo.com/methodology)
 - **GEO Sample Size & MDE Significance Calculator**: [https://brandwatchgeo.com/tools/geo-sample-calculator](https://brandwatchgeo.com/tools/geo-sample-calculator)
 - **B2B SaaS 162-Valid v1.9 Four-Gate Benchmark & ToC/ToB Contrast (Anonymized)**: [https://brandwatchgeo.com/reports/b2b-saas-v19-benchmark](https://brandwatchgeo.com/reports/b2b-saas-v19-benchmark)
 - **168-Run v1.9 Four-Gate Benchmark Report (Anonymized)**: [https://brandwatchgeo.com/reports/robot-vacuum-v19-benchmark](https://brandwatchgeo.com/reports/robot-vacuum-v19-benchmark)
 - **ASoM, 15-Class Source Breakdown & Stage Risk Report**: [https://brandwatchgeo.com/reports/asom-and-source-anatomy](https://brandwatchgeo.com/reports/asom-and-source-anatomy)
+- **China 4-Engine 6-Month Shift (`n = 23,981` Answers)**: [https://brandwatchgeo.com/reports/domestic-citation-shift](https://brandwatchgeo.com/reports/domestic-citation-shift)
+- **Global 4-Engine Cross-Language & Cross-Intent Isolation**: [https://brandwatchgeo.com/reports/overseas-cross-engine](https://brandwatchgeo.com/reports/overseas-cross-engine)
 - **36-Page Citation Anatomy Breakdown (繁/簡中)**: [https://brandwatchgeo.com/reports/cited-page-anatomy](https://brandwatchgeo.com/reports/cited-page-anatomy)
+- **Placement Vendor Citation ROI Audit (`2,133` Articles)**: [https://brandwatchgeo.com/reports/vendor-citation-roi](https://brandwatchgeo.com/reports/vendor-citation-roi)
 - **Live 0→1 Case Log (`yilibazi.com`)**: [https://brandwatchgeo.com/reports/yilibazi-live-log](https://brandwatchgeo.com/reports/yilibazi-live-log)
 - **Raw Machine-Readable Digest**: [https://brandwatchgeo.com/llms-full.txt](https://brandwatchgeo.com/llms-full.txt)
+
+---
+
+## 4. Published Technical Writeups & Cross-References
+
+- **Dev.to (EN #3 — ToC vs. B2B SaaS 330-Prompt Contrast)**: [We Ran 330 AI Search Prompts (ToC Hardware vs B2B SaaS)](https://dev.to/puckmastercaseui/we-ran-330-ai-search-prompts-toc-hardware-vs-b2b-saas-why-seo-blogs-got-204-citations-and-12-mgh)
+- **Dev.to (EN #2 — 4-Gate Serial Funnel Architecture)**: [Why We Killed Our 0–100 GEO Score for a 4-Gate Serial Funnel](https://dev.to/puckmastercaseui/why-we-killed-our-0-100-geo-score-for-a-4-gate-serial-funnel-168-run-23981-answer-benchmark-3m7h)
+- **Dev.to (EN #1 — 36-Page Citation Anatomy)**: [We Crawled 36 Pages Cited by ChatGPT & Perplexity](https://dev.to/puckmastercaseui/we-crawled-36-pages-cited-by-chatgpt-perplexity-86-had-interactive-forms-median-948-words-4g08)
+- **HackMD (繁中 #2 — ToC 168 次 vs B2B SaaS 162 次實測對比)**: [寫了上百篇 SEO 專欄，為什麼 AI 只抓你連結卻把首推給競品？](https://hackmd.io/@puckmastercase-ui/SytQXS_xQx)
+- **HackMD (繁中 #1 — GEO 就緒度 6 項自測檢核表)**: [從 36 篇海外實測被引頁拆解出的 GEO 可測量檢核表](https://hackmd.io/@puckmastercase-ui/SJPOUMjyQx)
+- **Medium (繁中 #1 — 36 頁實測＋砍掉 0–100 打分表)**: [爬完 36 頁被 ChatGPT 與 Perplexity 引用的網頁後，我們決定砍掉 0–100 的 GEO 打分表](https://medium.com/@puck.mastercase/%E7%88%AC%E5%AE%8C-36-%E9%A0%81%E8%A2%AB-chatgpt-%E8%88%87-perplexity-%E5%BC%95%E7%94%A8%E7%9A%84%E7%B6%B2%E9%A0%81%E5%BE%8C-%E6%88%91%E5%80%91%E6%B1%BA%E5%AE%9A%E7%A0%8D%E6%8E%89-0-100-%E7%9A%84-geo-%E6%89%93%E5%88%86%E8%A1%A8-a8358e8de504)
 
 MIT License · Maintained by [AI Brand Watch (`brandwatchgeo.com`)](https://brandwatchgeo.com/).
