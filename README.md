@@ -81,6 +81,7 @@ Instead of placeholder scores or synthetic examples, this repository publishes s
 - **English Benchmark Overview**: [https://brandwatchgeo.com/en](https://brandwatchgeo.com/en)
 - **v1.9 Four-Gate Self-Check & Printable A4 One-Pager**: [https://brandwatchgeo.com/methodology](https://brandwatchgeo.com/methodology)
 - **GEO Sample Size & MDE Significance Calculator**: [https://brandwatchgeo.com/tools/geo-sample-calculator](https://brandwatchgeo.com/tools/geo-sample-calculator)
+- **English B2B SaaS vs ToC 330-Run Benchmark (Anonymized)**: [https://brandwatchgeo.com/en/b2b-saas-benchmark](https://brandwatchgeo.com/en/b2b-saas-benchmark)
 - **B2B SaaS 162-Valid v1.9 Four-Gate Benchmark & ToC/ToB Contrast (Anonymized)**: [https://brandwatchgeo.com/reports/b2b-saas-v19-benchmark](https://brandwatchgeo.com/reports/b2b-saas-v19-benchmark)
 - **168-Run v1.9 Four-Gate Benchmark Report (Anonymized)**: [https://brandwatchgeo.com/reports/robot-vacuum-v19-benchmark](https://brandwatchgeo.com/reports/robot-vacuum-v19-benchmark)
 - **ASoM, 15-Class Source Breakdown & Stage Risk Report**: [https://brandwatchgeo.com/reports/asom-and-source-anatomy](https://brandwatchgeo.com/reports/asom-and-source-anatomy)
