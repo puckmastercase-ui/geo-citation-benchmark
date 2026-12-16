@@ -32,7 +32,7 @@ Instead of placeholder scores or synthetic examples, this repository publishes s
 | --- | ---: | ---: | --- |
 | **ChatGPT EN vs. ZH-TW** | 7 | **18.9%** | Do not rely on machine translation alone |
 | **Perplexity EN vs. ZH** | 10 | **18.2%** | Perplexity averages **19.6 citations** in ZH-TW |
-| **All Engines: Tool vs. Knowledge Prompts** | 28 | **11.6%** | Separate interactive tool landing pages from KB articles |
+| **All Engines: Tool vs. Knowledge Prompts** | 28 | **11.9%** | Separate interactive tool landing pages from KB articles |
 
 ### C. China 4-Engine Divergence, ASoM & Vendor ROI (`data/public-showcase.json`)
 
@@ -79,8 +79,10 @@ Instead of placeholder scores or synthetic examples, this repository publishes s
 
 - **Monthly Benchmark Archive (All Reports)**: [https://brandwatchgeo.com/reports](https://brandwatchgeo.com/reports)
 - **English Benchmark Overview**: [https://brandwatchgeo.com/en](https://brandwatchgeo.com/en)
-- **v1.9 Four-Gate Self-Check & Printable A4 One-Pager**: [https://brandwatchgeo.com/methodology](https://brandwatchgeo.com/methodology)
-- **GEO Sample Size & MDE Significance Calculator**: [https://brandwatchgeo.com/tools/geo-sample-calculator](https://brandwatchgeo.com/tools/geo-sample-calculator)
+- **English v1.9 Four-Gate Self-Check & Printable A4 One-Pager**: [https://brandwatchgeo.com/en/methodology](https://brandwatchgeo.com/en/methodology)
+- **English GEO Sample Size & MDE Significance Calculator**: [https://brandwatchgeo.com/en/geo-sample-calculator](https://brandwatchgeo.com/en/geo-sample-calculator)
+- **v1.9 Four-Gate Self-Check & Printable A4 One-Pager (ZH)**: [https://brandwatchgeo.com/methodology](https://brandwatchgeo.com/methodology)
+- **GEO Sample Size & MDE Significance Calculator (ZH)**: [https://brandwatchgeo.com/tools/geo-sample-calculator](https://brandwatchgeo.com/tools/geo-sample-calculator)
 - **English B2B SaaS vs ToC 330-Run Benchmark (Anonymized)**: [https://brandwatchgeo.com/en/b2b-saas-benchmark](https://brandwatchgeo.com/en/b2b-saas-benchmark)
 - **English 168-Run ToC Benchmark (Anonymized)**: [https://brandwatchgeo.com/en/robot-vacuum-benchmark](https://brandwatchgeo.com/en/robot-vacuum-benchmark)
 - **English 36-Page Citation Anatomy**: [https://brandwatchgeo.com/en/cited-page-anatomy](https://brandwatchgeo.com/en/cited-page-anatomy)
