@@ -79,8 +79,12 @@ Instead of placeholder scores or synthetic examples, this repository publishes s
 
 - **Monthly Benchmark Archive (All Reports)**: [https://brandwatchgeo.com/reports](https://brandwatchgeo.com/reports)
 - **English Benchmark Overview**: [https://brandwatchgeo.com/en](https://brandwatchgeo.com/en)
+- **English AI Crawler Readability & llms.txt Checker**: [https://brandwatchgeo.com/en/ai-crawler-checker](https://brandwatchgeo.com/en/ai-crawler-checker)
+- **English GEO Brand Monitoring & AI Tracker Comparison**: [https://brandwatchgeo.com/en/geo-tools-comparison](https://brandwatchgeo.com/en/geo-tools-comparison)
 - **English v1.9 Four-Gate Self-Check & Printable A4 One-Pager**: [https://brandwatchgeo.com/en/methodology](https://brandwatchgeo.com/en/methodology)
 - **English GEO Sample Size & MDE Significance Calculator**: [https://brandwatchgeo.com/en/geo-sample-calculator](https://brandwatchgeo.com/en/geo-sample-calculator)
+- **AI Crawler Readability & llms.txt Checker (ZH)**: [https://brandwatchgeo.com/tools/ai-crawler-checker](https://brandwatchgeo.com/tools/ai-crawler-checker)
+- **GEO Pricing & Contract Acceptance Checklist (ZH)**: [https://brandwatchgeo.com/guides/geo-pricing-and-audit](https://brandwatchgeo.com/guides/geo-pricing-and-audit)
 - **v1.9 Four-Gate Self-Check & Printable A4 One-Pager (ZH)**: [https://brandwatchgeo.com/methodology](https://brandwatchgeo.com/methodology)
 - **GEO Sample Size & MDE Significance Calculator (ZH)**: [https://brandwatchgeo.com/tools/geo-sample-calculator](https://brandwatchgeo.com/tools/geo-sample-calculator)
 - **English B2B SaaS vs ToC 330-Run Benchmark (Anonymized)**: [https://brandwatchgeo.com/en/b2b-saas-benchmark](https://brandwatchgeo.com/en/b2b-saas-benchmark)
