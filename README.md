@@ -82,12 +82,14 @@ Instead of placeholder scores or synthetic examples, this repository publishes s
 - **English AI Crawler Readability & llms.txt Checker**: [https://brandwatchgeo.com/en/ai-crawler-checker](https://brandwatchgeo.com/en/ai-crawler-checker)
 - **English Free llms.txt & AI robots.txt Generator**: [https://brandwatchgeo.com/en/llms-txt-generator](https://brandwatchgeo.com/en/llms-txt-generator)
 - **English GEO Brand Monitoring & AI Tracker Comparison**: [https://brandwatchgeo.com/en/geo-tools-comparison](https://brandwatchgeo.com/en/geo-tools-comparison)
+- **English GEO Audit Services, Scope Boundaries & Sample Report**: [https://brandwatchgeo.com/en/services](https://brandwatchgeo.com/en/services)
 - **English 0-to-1 GEO Case Study (yilibazi.com, 96 Runs)**: [https://brandwatchgeo.com/en/yilibazi-case-study](https://brandwatchgeo.com/en/yilibazi-case-study)
 - **English v1.9 Four-Gate Self-Check & Printable A4 One-Pager**: [https://brandwatchgeo.com/en/methodology](https://brandwatchgeo.com/en/methodology)
 - **English GEO Sample Size & MDE Significance Calculator**: [https://brandwatchgeo.com/en/geo-sample-calculator](https://brandwatchgeo.com/en/geo-sample-calculator)
 - **AI Crawler Readability & llms.txt Checker (ZH)**: [https://brandwatchgeo.com/tools/ai-crawler-checker](https://brandwatchgeo.com/tools/ai-crawler-checker)
 - **Free llms.txt & AI robots.txt Generator (ZH)**: [https://brandwatchgeo.com/tools/llms-txt-generator](https://brandwatchgeo.com/tools/llms-txt-generator)
 - **GEO Pricing & Contract Acceptance Checklist (ZH)**: [https://brandwatchgeo.com/guides/geo-pricing-and-audit](https://brandwatchgeo.com/guides/geo-pricing-and-audit)
+- **GEO Audit Services, Scope Boundaries & Redacted Sample Report (ZH)**: [https://brandwatchgeo.com/services](https://brandwatchgeo.com/services)
 - **v1.9 Four-Gate Self-Check & Printable A4 One-Pager (ZH)**: [https://brandwatchgeo.com/methodology](https://brandwatchgeo.com/methodology)
 - **GEO Sample Size & MDE Significance Calculator (ZH)**: [https://brandwatchgeo.com/tools/geo-sample-calculator](https://brandwatchgeo.com/tools/geo-sample-calculator)
 - **English B2B SaaS vs ToC 330-Run Benchmark (Anonymized)**: [https://brandwatchgeo.com/en/b2b-saas-benchmark](https://brandwatchgeo.com/en/b2b-saas-benchmark)
@@ -107,6 +109,8 @@ Instead of placeholder scores or synthetic examples, this repository publishes s
 
 ## 4. Published Technical Writeups & Cross-References
 
+- **Hashnode (EN #1 — Canonical GEO Tracker Audit)**: [How to Audit GEO Brand Monitoring Tools (Without Falling for 0–100 Scores or Single-Run Variance)](https://yilibazi.hashnode.dev/how-to-audit-geo-brand-monitoring-tools-without-falling-for-0-100-scores-or-single-run-variance)
+- **Dev.to (EN #4 — 0-to-1 Case Study & Free AI Crawler / llms.txt Stack)**: [0-to-1 GEO Case Study: 96 Perplexity Runs, 258 ChatGPT Sources & Free AI Crawler / llms.txt Tools](https://dev.to/puckmastercaseui/0-to-1-geo-case-study-96-perplexity-runs-258-chatgpt-sources-and-a-free-ai-crawler-llmstxt-5543)
 - **Dev.to (EN #3 — ToC vs. B2B SaaS 330-Prompt Contrast)**: [We Ran 330 AI Search Prompts (ToC Hardware vs B2B SaaS)](https://dev.to/puckmastercaseui/we-ran-330-ai-search-prompts-toc-hardware-vs-b2b-saas-why-seo-blogs-got-204-citations-and-12-mgh)
 - **Dev.to (EN #2 — 4-Gate Serial Funnel Architecture)**: [Why We Killed Our 0–100 GEO Score for a 4-Gate Serial Funnel](https://dev.to/puckmastercaseui/why-we-killed-our-0-100-geo-score-for-a-4-gate-serial-funnel-168-run-23981-answer-benchmark-3m7h)
 - **Dev.to (EN #1 — 36-Page Citation Anatomy)**: [We Crawled 36 Pages Cited by ChatGPT & Perplexity](https://dev.to/puckmastercaseui/we-crawled-36-pages-cited-by-chatgpt-perplexity-86-had-interactive-forms-median-948-words-4g08)
