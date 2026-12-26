@@ -16,7 +16,8 @@ Instead of placeholder scores or synthetic examples, this repository publishes s
 | **Named 5-Tool Comparison** (`Otterly.AI` / `Peec AI` / `Profound` / `Semrush` / `Ahrefs` vs. `AI Brand Watch`) | [https://brandwatchgeo.com/en/geo-tools-comparison](https://brandwatchgeo.com/en/geo-tools-comparison) |
 | **Variance, Wilson 95% CI & MDE Whitepaper** (reproducible CLI) | [https://brandwatchgeo.com/en/ai-visibility-variance-mde](https://brandwatchgeo.com/en/ai-visibility-variance-mde) · [`scripts/mde_wilson_audit.py`](scripts/mde_wilson_audit.py) |
 | **Free AI Crawler & `llms.txt` Checker** | [https://brandwatchgeo.com/en/ai-crawler-checker](https://brandwatchgeo.com/en/ai-crawler-checker) |
-| **Free `llms.txt` & AI `robots.txt` Generator** | [https://brandwatchgeo.com/en/llms-txt-generator](https://brandwatchgeo.com/en/llms-txt-generator) |
+| **Free `llms.txt` & AI `robots.txt` Generator** | [https://brandwatchgeo.com/en/llms-txt-generator](https://brandwatchgeo.com/en/llms-txt-generator) · [`scripts/llms_txt_gen.py`](scripts/llms_txt_gen.py) |
+| **Apify Actor — AI Crawler & `llms.txt` Auditor** | [`apify-actor/`](apify-actor/README.md) (RFC 9309 7-bot matrix + 36-page HTML signals) |
 | **Free GEO Sample Size & MDE Calculator** | [https://brandwatchgeo.com/en/geo-sample-calculator](https://brandwatchgeo.com/en/geo-sample-calculator) |
 
 ---
@@ -85,6 +86,22 @@ Instead of placeholder scores or synthetic examples, this repository publishes s
 | `docs/methodology.md` | **GEO-Knowhow v1.9** Four-Gate Three-State standard & anonymization rules |
 | `docs/ai-visibility-variance-mde.md` | Preprint whitepaper on Top-1 flip rates, Wilson 95% CIs, MDE tables & 3-state denominators |
 | `scripts/mde_wilson_audit.py` | Zero-dependency Python 3 CLI for MDE significance checks, Wilson 95% CIs & 3-state audits |
+| `scripts/llms_txt_gen.py` | Zero-dependency Python 3 CLI converting `sitemap.xml` / URLs into `llms.txt` & AI crawler `robots.txt` split templates (`--block-training`) |
+| `apify-actor/` | Deploy-ready Apify Actor (Node 20) auditing RFC 9309 7-bot `robots.txt`, `/llms.txt`, and 36-page citation structural signals |
+| `tests/test_clis.py` | Offline unit tests for `llms_txt_gen.py` (incl. SSRF checks) and `mde_wilson_audit.py` |
+
+### CLI Quick Start
+
+```bash
+# Generate llms.txt + search-allowed/training-blocked robots.txt from a local sitemap
+python scripts/llms_txt_gen.py --sitemap ./sitemap.xml --site-name "Your Site" --out ./llms.txt --robots-out ./robots.txt --block-training
+
+# Check whether "+8pp" on n=30 answers exceeds MDE noise bounds
+python scripts/mde_wilson_audit.py --baseline 0.50 --n 30 --lift 0.08
+
+# Run Apify Actor offline self-test (no Apify account required)
+node apify-actor/src/main.js --self-test
+```
 
 ---
 

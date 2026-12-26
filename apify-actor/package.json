@@ -1,0 +1,17 @@
+{
+  "name": "ai-crawler-llms-txt-auditor",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Apify Actor auditing RFC 9309 robots.txt 7-bot AI crawler access, /llms.txt, and 36-page citation structural signals.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "apify": "^3.2.0"
+  },
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node src/main.js --self-test"
+  }
+}

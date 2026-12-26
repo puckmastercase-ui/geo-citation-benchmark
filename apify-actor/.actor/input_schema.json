@@ -1,0 +1,28 @@
+{
+  "title": "AI Crawler Readability & llms.txt Auditor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "URLs to Audit",
+      "type": "array",
+      "description": "Public http(s) URLs to audit for AI crawler access, llms.txt, and structural citation signals.",
+      "editor": "stringList",
+      "default": ["https://brandwatchgeo.com/en/ai-crawler-checker"]
+    },
+    "checkLlmsTxt": {
+      "title": "Check /llms.txt at Origin Root",
+      "type": "boolean",
+      "description": "Probe <origin>/llms.txt and record HTTP status and byte length.",
+      "default": true
+    },
+    "userAgent": {
+      "title": "Custom User-Agent Header",
+      "type": "string",
+      "description": "Optional User-Agent used when fetching HTML, robots.txt, and llms.txt.",
+      "editor": "textfield",
+      "default": "AIBrandWatch-CrawlerAuditor/1.0 (+https://brandwatchgeo.com/en/ai-crawler-checker)"
+    }
+  },
+  "required": ["urls"]
+}

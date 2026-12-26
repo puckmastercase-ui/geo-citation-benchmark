@@ -1,0 +1,11 @@
+{
+  "actorSpecification": 1,
+  "name": "ai-crawler-llms-txt-auditor",
+  "title": "AI Crawler Readability, robots.txt & llms.txt Auditor (AI Brand Watch)",
+  "description": "Audit public URLs for live AI crawler access (OAI-SearchBot, GPTBot, ChatGPT-User, PerplexityBot, ClaudeBot, Googlebot, Bingbot), /llms.txt availability, and 36-page citation structural signals (static word count, interactive <form>, JSON-LD, FAQPage, WebApplication, hreflang).",
+  "version": "1.0",
+  "buildTag": "latest",
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md"
+}
