@@ -12,6 +12,7 @@ Instead of placeholder scores or synthetic examples, this repository publishes s
 
 | Category | Resource |
 | --- | --- |
+| **GitHub Pages Bilingual Docs Portal** | [https://puckmastercase-ui.github.io/geo-citation-benchmark/](https://puckmastercase-ui.github.io/geo-citation-benchmark/) |
 | **GEO Audit Services & Scope Boundaries** | [https://brandwatchgeo.com/en/services](https://brandwatchgeo.com/en/services) ([ZH Edition](https://brandwatchgeo.com/services)) |
 | **Named 5-Tool Comparison** (`Otterly.AI` / `Peec AI` / `Profound` / `Semrush` / `Ahrefs` vs. `AI Brand Watch`) | [https://brandwatchgeo.com/en/geo-tools-comparison](https://brandwatchgeo.com/en/geo-tools-comparison) |
 | **Variance, Wilson 95% CI & MDE Whitepaper** (reproducible CLI) | [https://brandwatchgeo.com/en/ai-visibility-variance-mde](https://brandwatchgeo.com/en/ai-visibility-variance-mde) · [`scripts/mde_wilson_audit.py`](scripts/mde_wilson_audit.py) |
