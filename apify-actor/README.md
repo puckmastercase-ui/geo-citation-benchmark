@@ -1,5 +1,7 @@
 # AI Crawler Readability, `robots.txt` & `llms.txt` Auditor (Apify Actor)
 
+> **Live on Apify Store**: [https://apify.com/brandwatchgeo/geo-citation-benchmark](https://apify.com/brandwatchgeo/geo-citation-benchmark) · **Publisher Profile**: [https://apify.com/brandwatchgeo](https://apify.com/brandwatchgeo)
+
 Audit any list of public URLs for **GEO-Knowhow v1.9 Gate 1 Discoverability** — with **zero synthetic 0–100 scores** and strict SSRF protection:
 
 1. **RFC 9309 `robots.txt` 7-Bot Matrix**: Checks `OAI-SearchBot`, `GPTBot`, `ChatGPT-User`, `PerplexityBot`, `ClaudeBot`, `Googlebot`, and `Bingbot` independently on each URL path.

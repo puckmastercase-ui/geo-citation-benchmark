@@ -18,7 +18,7 @@ Instead of placeholder scores or synthetic examples, this repository publishes s
 | **Variance, Wilson 95% CI & MDE Whitepaper** (reproducible CLI) | [https://brandwatchgeo.com/en/ai-visibility-variance-mde](https://brandwatchgeo.com/en/ai-visibility-variance-mde) · [`scripts/mde_wilson_audit.py`](scripts/mde_wilson_audit.py) |
 | **Free AI Crawler & `llms.txt` Checker** | [https://brandwatchgeo.com/en/ai-crawler-checker](https://brandwatchgeo.com/en/ai-crawler-checker) |
 | **Free `llms.txt` & AI `robots.txt` Generator** | [https://brandwatchgeo.com/en/llms-txt-generator](https://brandwatchgeo.com/en/llms-txt-generator) · [`scripts/llms_txt_gen.py`](scripts/llms_txt_gen.py) |
-| **Apify Actor — AI Crawler & `llms.txt` Auditor** | [`apify-actor/`](apify-actor/README.md) (RFC 9309 7-bot matrix + 36-page HTML signals) |
+| **Apify Actor — AI Crawler & `llms.txt` Auditor** | [Run on Apify Store](https://apify.com/brandwatchgeo/geo-citation-benchmark) · [`apify-actor/`](apify-actor/README.md) (RFC 9309 7-bot matrix + 36-page HTML signals) |
 | **Free GEO Sample Size & MDE Calculator** | [https://brandwatchgeo.com/en/geo-sample-calculator](https://brandwatchgeo.com/en/geo-sample-calculator) |
 
 ---
