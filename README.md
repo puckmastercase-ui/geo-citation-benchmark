@@ -8,6 +8,17 @@ Instead of placeholder scores or synthetic examples, this repository publishes s
 - **China 4-Engine Long-Run Corpus (`n = 23,981` answers, `235,562` normalized citations, `2,133` deduplicated placement articles)** across `Doubao`, `Qianwen`, `DeepSeek`, and `Yuanbao` (`2026-06` – `2026-11`, 6 continuous months), strictly anonymized at the export layer.
 - **Dual-Industry v1.9 Probing Benchmark (`n = 330` valid answers across Consumer Robot Vacuums `168` + B2B Collaborative SaaS `162/168`)** testing stability, cite-without-nomination loss, and commercial disclosure across the same 4 Chinese engines.
 
+### Quick-Access Interactive Tools, Whitepaper & Services
+
+| Category | Resource |
+| --- | --- |
+| **GEO Audit Services & Scope Boundaries** | [https://brandwatchgeo.com/en/services](https://brandwatchgeo.com/en/services) ([ZH Edition](https://brandwatchgeo.com/services)) |
+| **Named 5-Tool Comparison** (`Otterly.AI` / `Peec AI` / `Profound` / `Semrush` / `Ahrefs` vs. `AI Brand Watch`) | [https://brandwatchgeo.com/en/geo-tools-comparison](https://brandwatchgeo.com/en/geo-tools-comparison) |
+| **Variance, Wilson 95% CI & MDE Whitepaper** (reproducible CLI) | [https://brandwatchgeo.com/en/ai-visibility-variance-mde](https://brandwatchgeo.com/en/ai-visibility-variance-mde) · [`scripts/mde_wilson_audit.py`](scripts/mde_wilson_audit.py) |
+| **Free AI Crawler & `llms.txt` Checker** | [https://brandwatchgeo.com/en/ai-crawler-checker](https://brandwatchgeo.com/en/ai-crawler-checker) |
+| **Free `llms.txt` & AI `robots.txt` Generator** | [https://brandwatchgeo.com/en/llms-txt-generator](https://brandwatchgeo.com/en/llms-txt-generator) |
+| **Free GEO Sample Size & MDE Calculator** | [https://brandwatchgeo.com/en/geo-sample-calculator](https://brandwatchgeo.com/en/geo-sample-calculator) |
+
 ---
 
 ## 1. Key Findings at a Glance / 核心實測結論一覽
@@ -72,6 +83,8 @@ Instead of placeholder scores or synthetic examples, this repository publishes s
 | `data/robot-vacuum-168-benchmark.json` | Anonymized 168-run 4-engine stability & v1.9 Four-Gate telemetry |
 | `data/b2b-saas-162-benchmark.json` | Anonymized 162-valid (168-run) B2B SaaS v1.9 telemetry & ToC/ToB contrast |
 | `docs/methodology.md` | **GEO-Knowhow v1.9** Four-Gate Three-State standard & anonymization rules |
+| `docs/ai-visibility-variance-mde.md` | Preprint whitepaper on Top-1 flip rates, Wilson 95% CIs, MDE tables & 3-state denominators |
+| `scripts/mde_wilson_audit.py` | Zero-dependency Python 3 CLI for MDE significance checks, Wilson 95% CIs & 3-state audits |
 
 ---
 
@@ -85,6 +98,7 @@ Instead of placeholder scores or synthetic examples, this repository publishes s
 - **English GEO Audit Services, Scope Boundaries & Sample Report**: [https://brandwatchgeo.com/en/services](https://brandwatchgeo.com/en/services)
 - **English 0-to-1 GEO Case Study (yilibazi.com, 96 Runs)**: [https://brandwatchgeo.com/en/yilibazi-case-study](https://brandwatchgeo.com/en/yilibazi-case-study)
 - **English v1.9 Four-Gate Self-Check & Printable A4 One-Pager**: [https://brandwatchgeo.com/en/methodology](https://brandwatchgeo.com/en/methodology)
+- **English AI Visibility Variance, Wilson CIs & MDE Whitepaper**: [https://brandwatchgeo.com/en/ai-visibility-variance-mde](https://brandwatchgeo.com/en/ai-visibility-variance-mde)
 - **English GEO Sample Size & MDE Significance Calculator**: [https://brandwatchgeo.com/en/geo-sample-calculator](https://brandwatchgeo.com/en/geo-sample-calculator)
 - **AI Crawler Readability & llms.txt Checker (ZH)**: [https://brandwatchgeo.com/tools/ai-crawler-checker](https://brandwatchgeo.com/tools/ai-crawler-checker)
 - **Free llms.txt & AI robots.txt Generator (ZH)**: [https://brandwatchgeo.com/tools/llms-txt-generator](https://brandwatchgeo.com/tools/llms-txt-generator)
@@ -117,5 +131,6 @@ Instead of placeholder scores or synthetic examples, this repository publishes s
 - **HackMD (繁中 #2 — ToC 168 次 vs B2B SaaS 162 次實測對比)**: [寫了上百篇 SEO 專欄，為什麼 AI 只抓你連結卻把首推給競品？](https://hackmd.io/@puckmastercase-ui/SytQXS_xQx)
 - **HackMD (繁中 #1 — GEO 就緒度 6 項自測檢核表)**: [從 36 篇海外實測被引頁拆解出的 GEO 可測量檢核表](https://hackmd.io/@puckmastercase-ui/SJPOUMjyQx)
 - **Medium (繁中 #1 — 36 頁實測＋砍掉 0–100 打分表)**: [爬完 36 頁被 ChatGPT 與 Perplexity 引用的網頁後，我們決定砍掉 0–100 的 GEO 打分表](https://medium.com/@puck.mastercase/%E7%88%AC%E5%AE%8C-36-%E9%A0%81%E8%A2%AB-chatgpt-%E8%88%87-perplexity-%E5%BC%95%E7%94%A8%E7%9A%84%E7%B6%B2%E9%A0%81%E5%BE%8C-%E6%88%91%E5%80%91%E6%B1%BA%E5%AE%9A%E7%A0%8D%E6%8E%89-0-100-%E7%9A%84-geo-%E6%89%93%E5%88%86%E8%A1%A8-a8358e8de504)
+- **Zhihu (简中 #1 — 330 次实测揭秘「只引不提」陷阱)**: [花了大钱做 SEO 内容却只进 AI 参考区拿不到首推？330 次实测揭秘「只引不提」陷阱](https://zhuanlan.zhihu.com/p/2119947899610186609)
 
 MIT License · Maintained by [AI Brand Watch (`brandwatchgeo.com`)](https://brandwatchgeo.com/).
