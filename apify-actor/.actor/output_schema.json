@@ -1,0 +1,20 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "AI Crawler Readability & llms.txt Audit Results",
+  "description": "Structured GEO-Knowhow v1.9 Gate 1 discoverability dataset for each audited URL.",
+  "type": "object",
+  "properties": {
+    "auditResults": {
+      "type": "string",
+      "title": "Audit Results Dataset",
+      "description": "All audited URL records with 7-bot robots.txt matrix, /llms.txt check, and 36-page HTML signals.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "overview": {
+      "type": "string",
+      "title": "Gate 1 Summary Table",
+      "description": "Compact overview of HTTP status, Gate 1 verdict, llms.txt presence, and structural signals.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}

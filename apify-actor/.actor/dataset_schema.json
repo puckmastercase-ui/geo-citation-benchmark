@@ -1,0 +1,52 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "auditedAt": { "type": "string", "title": "Audited At (UTC)" },
+      "url": { "type": "string", "title": "Audited URL" },
+      "finalUrl": { "type": "string", "title": "Final URL" },
+      "httpStatus": { "type": "integer", "title": "HTTP Status" },
+      "gate1DiscoverabilityState": {
+        "type": "string",
+        "title": "Gate 1 State",
+        "enum": ["Passed", "Gap", "Unknown"]
+      },
+      "robotsTxtStatus": { "type": "integer", "title": "robots.txt HTTP Status" },
+      "robotsAccess": { "type": "object", "title": "7-Bot robots.txt Matrix" },
+      "llmsTxt": { "type": "object", "title": "/llms.txt Probe" },
+      "signals36Page": { "type": "object", "title": "36-Page Citation Structural Signals" },
+      "methodology": { "type": "string", "title": "Methodology" },
+      "reference": { "type": "string", "title": "Reference URL" },
+      "error": { "type": "string", "title": "Error (if Unknown)" }
+    },
+    "required": ["auditedAt", "url", "gate1DiscoverabilityState"]
+  },
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {
+        "fields": [
+          "url",
+          "httpStatus",
+          "gate1DiscoverabilityState",
+          "robotsTxtStatus",
+          "llmsTxt",
+          "signals36Page"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "url": { "label": "URL", "format": "link" },
+          "httpStatus": { "label": "HTTP", "format": "number" },
+          "gate1DiscoverabilityState": { "label": "Gate 1", "format": "text" },
+          "robotsTxtStatus": { "label": "robots.txt HTTP", "format": "number" },
+          "llmsTxt": { "label": "llms.txt", "format": "object" },
+          "signals36Page": { "label": "36-Page Signals", "format": "object" }
+        }
+      }
+    }
+  }
+}
