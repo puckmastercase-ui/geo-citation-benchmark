@@ -152,6 +152,7 @@ node apify-actor/src/main.js --self-test
 - **HackMD (繁中 #2 — ToC 168 次 vs B2B SaaS 162 次實測對比)**: [寫了上百篇 SEO 專欄，為什麼 AI 只抓你連結卻把首推給競品？](https://hackmd.io/@puckmastercase-ui/SytQXS_xQx)
 - **HackMD (繁中 #1 — GEO 就緒度 6 項自測檢核表)**: [從 36 篇海外實測被引頁拆解出的 GEO 可測量檢核表](https://hackmd.io/@puckmastercase-ui/SJPOUMjyQx)
 - **Medium (繁中 #1 — 36 頁實測＋砍掉 0–100 打分表)**: [爬完 36 頁被 ChatGPT 與 Perplexity 引用的網頁後，我們決定砍掉 0–100 的 GEO 打分表](https://medium.com/@puck.mastercase/%E7%88%AC%E5%AE%8C-36-%E9%A0%81%E8%A2%AB-chatgpt-%E8%88%87-perplexity-%E5%BC%95%E7%94%A8%E7%9A%84%E7%B6%B2%E9%A0%81%E5%BE%8C-%E6%88%91%E5%80%91%E6%B1%BA%E5%AE%9A%E7%A0%8D%E6%8E%89-0-100-%E7%9A%84-geo-%E6%89%93%E5%88%86%E8%A1%A8-a8358e8de504)
+- **Juejin (简中 #1 — 0 预算体检 CLI · 审核中)**: [0 预算落地 AI 搜索可读性体检：开源 llms.txt 生成 CLI、七爬虫 robots.txt 与 MDE 样本量验算](https://juejin.cn/post/7723417698965553194)
 - **Zhihu (简中 #2 — 0 预算体检：`llms.txt` CLI、七爬虫 `robots.txt` 与 MDE 实战)**: [0 预算也能做 AI 搜索可读性体检：开源 llms.txt 生成脚本、七爬虫 robots.txt 模板与 MDE 样本量实战](https://zhuanlan.zhihu.com/p/2120463146120901120)
 - **Zhihu (简中 #1 — 330 次实测揭秘「只引不提」陷阱)**: [花了大钱做 SEO 内容却只进 AI 参考区拿不到首推？330 次实测揭秘「只引不提」陷阱](https://zhuanlan.zhihu.com/p/2119947899610186609)
 
