@@ -17,7 +17,7 @@ Instead of placeholder scores or synthetic examples, this repository publishes s
 | **Named 5-Tool Comparison** (`Otterly.AI` / `Peec AI` / `Profound` / `Semrush` / `Ahrefs` vs. `AI Brand Watch`) | [https://brandwatchgeo.com/en/geo-tools-comparison](https://brandwatchgeo.com/en/geo-tools-comparison) |
 | **Variance, Wilson 95% CI & MDE Whitepaper** (reproducible CLI) | [https://brandwatchgeo.com/en/ai-visibility-variance-mde](https://brandwatchgeo.com/en/ai-visibility-variance-mde) · [`scripts/mde_wilson_audit.py`](scripts/mde_wilson_audit.py) |
 | **Free AI Crawler & `llms.txt` Checker** | [https://brandwatchgeo.com/en/ai-crawler-checker](https://brandwatchgeo.com/en/ai-crawler-checker) |
-| **Free `llms.txt` & AI `robots.txt` Generator** | [https://brandwatchgeo.com/en/llms-txt-generator](https://brandwatchgeo.com/en/llms-txt-generator) · [`scripts/llms_txt_gen.py`](scripts/llms_txt_gen.py) |
+| **Free `llms.txt` & AI `robots.txt` Generator** | [https://brandwatchgeo.com/en/llms-txt-generator](https://brandwatchgeo.com/en/llms-txt-generator) · [`scripts/llms_txt_gen.py`](scripts/llms_txt_gen.py) · [Guide](docs/llms-txt-generator.md) |
 | **Apify Actor — AI Crawler & `llms.txt` Auditor** | [Run on Apify Store](https://apify.com/brandwatchgeo/geo-citation-benchmark) · [`apify-actor/`](apify-actor/README.md) (RFC 9309 7-bot matrix + 36-page HTML signals) |
 | **Free GEO Sample Size & MDE Calculator** | [https://brandwatchgeo.com/en/geo-sample-calculator](https://brandwatchgeo.com/en/geo-sample-calculator) |
 
@@ -86,6 +86,7 @@ Instead of placeholder scores or synthetic examples, this repository publishes s
 | `data/b2b-saas-162-benchmark.json` | Anonymized 162-valid (168-run) B2B SaaS v1.9 telemetry & ToC/ToB contrast |
 | `docs/methodology.md` | **GEO-Knowhow v1.9** Four-Gate Three-State standard & anonymization rules |
 | `docs/ai-visibility-variance-mde.md` | Preprint whitepaper on Top-1 flip rates, Wilson 95% CIs, MDE tables & 3-state denominators |
+| `docs/llms-txt-generator.md` | Usage, RFC 9309 bot-split matrix, SSRF guard & Apify Actor guide for `llms_txt_gen.py` |
 | `scripts/mde_wilson_audit.py` | Zero-dependency Python 3 CLI for MDE significance checks, Wilson 95% CIs & 3-state audits |
 | `scripts/llms_txt_gen.py` | Zero-dependency Python 3 CLI converting `sitemap.xml` / URLs into `llms.txt` & AI crawler `robots.txt` split templates (`--block-training`) |
 | `apify-actor/` | Deploy-ready Apify Actor (Node 20) auditing RFC 9309 7-bot `robots.txt`, `/llms.txt`, and 36-page citation structural signals |
@@ -141,8 +142,10 @@ node apify-actor/src/main.js --self-test
 
 ## 4. Published Technical Writeups & Cross-References
 
+- **Hashnode (EN #3 — AI Crawler Readability & 36-Page Anatomy)**: [Auditing AI Crawler Readability: RFC 9309 7-Bot Checks, llms.txt & What 36 Cited Pages Actually Share](https://yilibazi.hashnode.dev/auditing-ai-crawler-readability-rfc-9309-7-bot-checks-llms-txt-what-36-cited-pages-actually-share)
 - **Hashnode (EN #2 — Wilson 95% CIs, MDE Tables & Python Audit CLI)**: [Auditing AI Search Visibility Without Guessing: Wilson 95% CIs, MDE Tables & a Python CLI](https://yilibazi.hashnode.dev/auditing-ai-search-visibility-without-guessing-wilson-95-cis-mde-tables-a-python-cli)
 - **Hashnode (EN #1 — Canonical GEO Tracker Audit)**: [How to Audit GEO Brand Monitoring Tools (Without Falling for 0–100 Scores or Single-Run Variance)](https://yilibazi.hashnode.dev/how-to-audit-geo-brand-monitoring-tools-without-falling-for-0-100-scores-or-single-run-variance)
+- **Dev.to (EN #7 — Zero-Dependency `llms.txt` & RFC 9309 Bot-Split CLI)**: [Zero-Dependency Python CLI: Generate llms.txt & Split RFC 9309 AI Search vs. Training Bots](https://dev.to/puckmastercaseui/zero-dependency-python-cli-generate-llmstxt-split-rfc-9309-ai-search-vs-training-bots-1feo)
 - **Dev.to (EN #6 — $0–$50/mo Startup AI Visibility Stack & Open-Source CLIs)**: [Tracking AI Search Visibility on a $0–$50/mo Startup Budget: Peec AI vs. Profound vs. Semrush & Open-Source CLIs](https://dev.to/puckmastercaseui/tracking-ai-search-visibility-on-a-0-50mo-startup-budget-peec-ai-vs-profound-vs-semrush--3d9k)
 - **Dev.to (EN #5 — Why +8% on 30 Prompts Is Noise + Python CLI)**: [Why "+8% AI Visibility" on 30 Prompts Is Noise — A Zero-Dependency Python CLI for Wilson CIs & MDE](https://dev.to/puckmastercaseui/why-8-ai-visibility-on-30-prompts-is-noise-a-zero-dependency-python-cli-for-wilson-cis-mde-klf)
 - **Dev.to (EN #4 — 0-to-1 Case Study & Free AI Crawler / llms.txt Stack)**: [0-to-1 GEO Case Study: 96 Perplexity Runs, 258 ChatGPT Sources & Free AI Crawler / llms.txt Tools](https://dev.to/puckmastercaseui/0-to-1-geo-case-study-96-perplexity-runs-258-chatgpt-sources-and-a-free-ai-crawler-llmstxt-5543)
@@ -152,6 +155,7 @@ node apify-actor/src/main.js --self-test
 - **HackMD (繁中 #2 — ToC 168 次 vs B2B SaaS 162 次實測對比)**: [寫了上百篇 SEO 專欄，為什麼 AI 只抓你連結卻把首推給競品？](https://hackmd.io/@puckmastercase-ui/SytQXS_xQx)
 - **HackMD (繁中 #1 — GEO 就緒度 6 項自測檢核表)**: [從 36 篇海外實測被引頁拆解出的 GEO 可測量檢核表](https://hackmd.io/@puckmastercase-ui/SJPOUMjyQx)
 - **Medium (繁中 #1 — 36 頁實測＋砍掉 0–100 打分表)**: [爬完 36 頁被 ChatGPT 與 Perplexity 引用的網頁後，我們決定砍掉 0–100 的 GEO 打分表](https://medium.com/@puck.mastercase/%E7%88%AC%E5%AE%8C-36-%E9%A0%81%E8%A2%AB-chatgpt-%E8%88%87-perplexity-%E5%BC%95%E7%94%A8%E7%9A%84%E7%B6%B2%E9%A0%81%E5%BE%8C-%E6%88%91%E5%80%91%E6%B1%BA%E5%AE%9A%E7%A0%8D%E6%8E%89-0-100-%E7%9A%84-geo-%E6%89%93%E5%88%86%E8%A1%A8-a8358e8de504)
+- **Tencent Cloud Developer (简中 #1 — 纯技术 RFC 9309 / `llms.txt` / MDE)**: [Python 零依赖实践：基于 RFC 9309 解析 AI 爬虫 robots.txt、生成 llms.txt 与 Wilson MDE 样本量校验](https://cloud.tencent.com/developer/article/2822521)
 - **Juejin (简中 #1 — 0 预算体检 CLI)**: [0 预算落地 AI 搜索可读性体检：开源 llms.txt 生成 CLI、七爬虫 robots.txt 与 MDE 样本量验算](https://juejin.cn/post/7723417698965553194)
 - **Zhihu (简中 #2 — 0 预算体检：`llms.txt` CLI、七爬虫 `robots.txt` 与 MDE 实战)**: [0 预算也能做 AI 搜索可读性体检：开源 llms.txt 生成脚本、七爬虫 robots.txt 模板与 MDE 样本量实战](https://zhuanlan.zhihu.com/p/2120463146120901120)
 - **Zhihu (简中 #1 — 330 次实测揭秘「只引不提」陷阱)**: [花了大钱做 SEO 内容却只进 AI 参考区拿不到首推？330 次实测揭秘「只引不提」陷阱](https://zhuanlan.zhihu.com/p/2119947899610186609)
